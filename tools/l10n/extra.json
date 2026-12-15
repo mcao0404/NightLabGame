@@ -89,5 +89,15 @@
 "金光": "Gold-Light ",
 "关闭": "Off",
 "基础": "Basic",
-"光电": "Photo"
+"光电": "Photo",
+"实战经验 ": "Field Experience Lv ",
+"实战经验": "Field Experience",
+"移速 +3%": "Move speed +3%",
+"能量积攒 +5%": "Energy gain +5%",
+"暴击率 +2%": "Crit rate +2%",
+"脉冲范围 +4%": "Pulse range +4%",
+"闪避冷却 −4%": "Dodge cooldown −4%",
+"连败补助：下一局开局 +": "Comeback aid: next run starts with +",
+"，生命上限 +1": ", max HP +1",
+"清除": "Clears"
 }
