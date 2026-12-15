@@ -1,0 +1,560 @@
+1700	Recall
+1701	Press L, tap 'Recall' or dodge. The recall path cuts through enemies; a dodge-recall deals +1. Auto-recalls after 3.3 s.
+1702	Guard Break
+1703	Recalls, finishers and perfect dodges fill the boss's cyan bar, interrupting its move and adding 40% damage briefly.
+1704	Choose a plugin on the first floor, after boss fights and after kept promises, up to six per run.
+1705	Press I or tap the Break Room in the hall. Hear your senior's stories and pick a keepsake for the next run.
+1706	Start & Finish
+1707	At full energy press Q or tap Ult, then Q or End to finish. First form lasts 2.36 s, 3.15 s once advanced.
+1708	Invite on the character screen. With one finding learned you can equip that field under 'Synergy' when paused.
+1709	Opening
+1710	Specialties trigger synergy and restore energy. The thin line at the top left shows cooldown or ultimate time. A finisher on a boss breaks 8 more guard.
+1711	Refinement
+1712	At 3, 6 and 9 findings of a group, synergy cooldown drops 0.35 s each and energy return rises by 1.
+1713	Switch Field
+1714	Advisor and companion are kept. No switching during the ultimate; saved each floor. Director Jin gives at most 5 funding per floor.
+1715	Simulate
+1716	Tap 'Loadout' to try any field and synergy. Breakthrough-tier synergy only, no findings included.
+1717	Research Archive
+1718	The Research Codex can search all
+1719	 entries. A gold diamond means recorded. Browsing unlocks nothing.
+1720	Backpack
+1721	Press T or tap Backpack. Swap chip and core once per floor each; kept across floors.
+1722	Charge, perfect dodge, ultimate, recall and specialty each have twelve chips. Cooldown 6 s.
+1723	Mutant bullets carry anomalies. A perfect dodge, a tonic or clearing the room removes them. Mutants always drop a tonic.
+1724	After signing, win two fights for 3 parts and 15 funding. Pay 8 funding to fix it midway.
+1725	Unlocked by defeating bosses. The sim lets you freely try chips, tonics, faults, anomalies and cores.
+1726	Controls
+1727	Rules
+1728	<h2>How to Play</h2><div class=\"tabs\">
+1729	<span class=\"featGot\">Achieved</span>
+1730	<span class=\"featNo\">Funding +
+1731	Worn
+1732	Wear
+1733	<span class=\"featNo\">Title '
+1734	'　Funding +
+1735	Achieved
+1736	　·　Title '
+1737	<h2>Achievements</h2>
+1738	‹ Prev
+1739	Next ›
+1740	Researcher Records
+1741	<small>Runs
+1742	　·　Cleared
+1743	Deepest floor
+1744	 · Clears
+1745	　Speedrun clears
+1746	　Endless deepest
+1747	<br>Best score
+1748	Total runs
+1749	　·　Boss Bane
+1750	<h2>Researcher Records</h2><div class=\"feat\">
+1751	Endless mode is open: turn on 'Endless' on the character screen.
+1752	Clear the fifty-floor Lab Zone once to open Endless mode.
+1753	Game Sound
+1754	Music
+1755	Camera Shake
+1756	J Auto-Aim
+1757	Color Assist (bright yellow warnings)
+1758	Classic Menu (no walking in the hall)
+1759	Button Size
+1760	Small
+1761	Normal
+1762	Large
+1763	Left-Hand Mode (stick on the right)
+1764	Fill Screen in Landscape
+1765	Audio, Video & Controls
+1766	<h2>Settings</h2>
+1767	On
+1768	Off
+1769	Key Bindings
+1770	Save Export / Import
+1771	Xiaoman's Training
+1772	Defaults restored
+1773	Press a key… (Esc to cancel)
+1774	Movement is fixed to W A S D and arrow keys
+1775	<h2>Key Bindings</h2>
+1776	Click a row, then press the key you want.
+1777	Restore Defaults
+1778	Copied to clipboard.
+1779	The text below is selected. Please copy it manually.
+1780	Save file downloaded.
+1781	Files can't be downloaded here. Use 'Copy'.
+1782	This text is not a Night Lab save. Nothing imported.
+1783	Confirm overwriting current records
+1784	Importing overwrites all records on this device, then the page reloads.
+1785	Save a copy before changing device or clearing the browser
+1786	<h2>Save Export / Import</h2><p>Export: tap 'Copy' or 'Download File' and keep the text safe.<br>Import: paste the saved text in the box below and tap 'Import'.</p><p><textarea id=\"backupBox\" rows=\"4\" spellcheck=\"false\" placeholder=\"Paste save text here to import\" aria-label=\"Save text\"></textarea></p><p class=\"footnote\" id=\"backupMsg\">
+1787	Copy
+1788	Download File
+1789	Import
+1790	Sim Room ·
+1791	Endless
+1792	Core
+1793	Anom
+1794	II
+1795	I
+1796	Chg
+1797	I
+1798	II
+1799	III
+1800	<div class=\"atlas\"><div class=\"foliohead\"><div><small>BIOLOGY DEPT.　 /　 NIGHT SHIFT LOG</small><h1>Research Archive</h1></div>
+1801	　Recorded<i style=\"--p:
+1802	<div class=\"folioBody\"><div class=\"volumes\"></div><div class=\"find\"><select aria-label=\"Codex category\" id=\"typeList\"></select>
+1803	<input id=\"lookup\" placeholder=\"Search · name or effect\" type=\"search\" maxlength=\"48\" autocomplete=\"off\" aria-label=\"Search codex\"><select id=\"filter\" aria-label=\"Record status\"><option value=\"\">All statuses</option><option value=\"yes\">Recorded</option><option value=\"no\">Not recorded</option></select></div>
+1804	<div class=\"folio\"><div class=\"pages\"><div class=\"stamps\"></div><div class=\"flip\"><button id=\"prev\">‹　Prev</button><span></span><button id=\"next\">Next　›</button></div></div><div class=\"feature\"></div></div></div></div>
+1805	All
+1806	<option value=\"\">All categories</option>
+1807	<p>No matching entry.<br>Try another name or status.</p>
+1808	<div class=\"folioTag\">No.
+1809	Recorded
+1810	Not recorded
+1811	You haven't heard this night talk yet.
+1812	Full description and how to record
+1813	<footer><b>Record</b>
+1814	 entries　·
+1815	Risk removed.
+1816	Swap chips once per floor, or keep the old one. Pick the trigger that fits how you fight.
+1817	Tonics drop from mutants. Using one also removes short anomalies. Cooldown 6 s.
+1818	 needs
+1819	Sign voluntarily and pass two combat rooms with the fault for 3 parts and 15 funding. Ending early forfeits the reward.
+1820	Collect by defeating a boss. Swap once per floor. Temporary shields apply on entering the next fight.
+1821	Only the latest anomaly is kept. A perfect dodge, a tonic or clearing the room removes it.
+1822	Signed
+1823	Equipped
+1824	Use
+1825	Use ×
+1826	Try
+1827	Active
+1828	Sign
+1829	Details
+1830	No chip
+1831	No core
+1832	No risk
+1833	Fault · left
+1834	 fights
+1835	No anomaly
+1836	Sim · Free Trial
+1837	 · Funding
+1838	<h2>Backpack</h2><div class=\"stateTags\">
+1839	Rules
+1840	No anomaly right now.
+1841	No tonics. They go into the backpack when you kill a mutant.
+1842	Not collected yet. Defeating a boss in the Sim Room also collects it.
+1843	Nothing to choose yet.
+1844	<div class=\"flip\"><button data-go=\"prev\">‹　Prev</button><span>
+1845	</span><button data-go=\"next\">Next　›</button></div>
+1846	View the backpack after a clear and use it in the next fight.
+1847	The sim allows trials at any time. Trial cores are not unlocked permanently.
+1848	A risk was already signed this floor.
+1849	Free
+1850	8 funding
+1851	Fix</button>
+1852	Resume Fight
+1853	Equipped
+1854	Equipped
+1855	 raised to +
+1856	Attack interval −8%
+1857	Damage +1, choose a module
+1858	Attack interval −8% more
+1859	Damage +1, element power doubled
+1860	Tier 5 reached · Element power doubled
+1861
+1862	 · Engraved
+1863	Parts
+1864	 funding · Buy and equip
+1865	Mod +
+1866	 parts
+1867	Next tier
+1868	Sim Room · Free Mods
+1869	Portable Bench · Floor
+1870	<h2>Instrument Mods</h2>
+1871	<div class=\"bench\"><div class=\"tray\"><h3>Backpack</h3><div class=\"rack\">
+1872	</div><h3>This Floor's Stock</h3><div class=\"rack\">
+1873	<small>All instruments on this floor collected</small>
+1874	Attack & Charge
+1875	<div class=\"numbers\"><span>Base damage
+1876	</span><span>Attack
+1877	 s</span></div>
+1878	Short by
+1879	<div class=\"bottom\"><span>Clears give parts; bosses drop 3 more. Swapping keeps this run's upgrades.</span>
+1880	Auto Play
+1881	Pause Playback
+1882	Boss Observation Room　/
+1883	</h2><div class=\"reelStage\"><button data-go=\"prev\" aria-label=\"Previous\">‹</button><img id=\"poseView\" alt=\"
+1884	\"><button data-go=\"next\" aria-label=\"Next\">›</button></div><strong id=\"poseTitle\"></strong>
+1885	 · How to Counter
+1886	First Move
+1887	Second Move
+1888	<button class=\"action\" id=\"poseRun\" data-go=\"loop\">Pause Playback</button>
+1889	To Sim Room
+1890	Single simulation · No save used
+1891	<h1>Sim Room</h1>
+1892	<div class=\"two\"><div><h3>Anomaly Bosses　·　18</h3><div class=\"kings\">
+1893	How to Counter
+1894	</small></span><em>Loadout ›</em></button></div>
+1895	<div><h3>Researcher & Field</h3><div class=\"segments\">
+1896	</div><h3>Lab Instruments　·　36</h3><div class=\"segments\">
+1897	Move Preview
+1898	Mutation ·
+1899	Mutation · Off
+1900	Challenge
+1901	</div><span class=\"footnote\">Full energy · Max HP +3 · 20 parts included · No rewards</span></div>
+1902	Synergy ·
+1903	Probe ·
+1904	Advisor·
+1905	<p>Defeat the boss to reveal the next stretch.</p>
+1906	<h2>Route Map</h2><div class=\"routeFloors\" style=\"--n:
+1907	</div><p class=\"footnote\">Each room links to only two rooms on the next floor. The portals after a clear are the rooms linked to yours.</p>
+1908	<p class=\"routeNext\">Next floor options</p>
+1909	No field chosen
+1910	After floor
+1911	 choose an exclusive field
+1912	<h2>Paused</h2><p>
+1913	　·　Cleared
+1914	Skills, Ultimate & Synergy
+1915	 tier
+1916	Dodge Follow-up
+1917	 · Charge
+1918	Title
+1919	Route
+1920	Settings
+1921	Guide
+1922	Resume
+1923	This simulation does not affect run progress
+1924	Back at the title you resume from this floor. Mods are saved each floor
+1925	Simulation Won
+1926	So Close
+1927	Perfect Dodge
+1928	HP Left
+1929	Retry · R
+1930	This Shift Is Over
+1931	Defeated by
+1932	Lab Zone
+1933	New personal floor record
+1934	Check your gear and head back to the hall
+1935	</b><span>Score
+1936	　·　New best score for this researcher
+1937	　·　Best
+1938	<div class=\"runStamp featNew\">Daily Challenge ·
+1939	　Today's best
+1940	(new)
+1941	　Funding +
+1942	<div class=\"runStamp featNew\">New achievement
+1943	Difficulty
+1944	 fastest
+1945	　·　Difficulty unlocked:
+1946	Personal deepest
+1947	Best streak
+1948	No-damage floors
+1949	<div class=\"runStamp\">Guard breaks
+1950	　·　Recalls
+1951	　·　Most in one line
+1952	 foes　·　Promises kept
+1953	Funding +
+1954	Carried
+1955	　Floors
+1956	　Bosses
+1957	　·　Lab Group holds
+1958	 funding　·　Seed
+1959	Hall
+1960	Switch
+1961	Retry Same Setup · R
+1962	Break Room · New Story
+1963	Patrol Fox
+1964	Patrol Fox I
+1965	Patrol Fox II
+1966	Patrol Fox III
+1967	Fire
+1968	Chases nearby foes
+1969	Chase: pounces on the nearest anomaly
+1970	Double Strike: pounces on two anomalies
+1971	Triple Strike: pounces on three for more damage
+1972	Messenger Bird
+1973	Messenger Bird I
+1974	Messenger Bird II
+1975	Messenger Bird III
+1976	Wind
+1977	Wind blades restore energy
+1978	Wind Blade: hurts foes and restores energy
+1979	Clear Call: specialty cooldown −1 s when it acts
+1980	Long Wind: bigger blades, double energy
+1981	Shield Turtle
+1982	Shield Turtle I
+1983	Shield Turtle II
+1984	Shield Turtle III
+1985	Water
+1986	Guards and shocks foes
+1987	Shock: guards and shocks nearby foes
+1988	Armor: its first action each floor gives a shield
+1989	Renewal: wider shock; its first action each floor heals 1 HP
+1990	First-Aid Rabbit
+1991	First-Aid Rabbit I
+1992	First-Aid Rabbit II
+1993	First-Aid Rabbit III
+1994	Moon
+1995	Grinds medicine to heal
+1996	Medicine: first action each floor heals 1 HP, then restores energy
+1997	Cold Shield: at full HP gives a shield instead (once per floor)
+1998	Ice Crystal: can heal twice per floor
+1999	Rolling Bear
+2000	Rolling Bear I
+2001	Rolling Bear II
+2002	Rolling Bear III
+2003	Earth
+2004	Rolls through a line
+2005	Roll: curls into a ball and smashes through anomalies
+2006	Iron Chew: its first action each floor gives 1 part
+2007	Iron Ball: rolls further and harder, stunning what it hits
+2008	Droplet Fish
+2009	Droplet Fish I
+2010	Droplet Fish II
+2011	Droplet Fish III
+2012	Water wave pushes foes
+2013	Wave: pushes nearby anomalies away and dazes them
+2014	Luck: its first action each floor resets your specialty cooldown
+2015	Boost: bigger wave, double damage
+2016	Lucky Cat
+2017	Lucky Cat I
+2018	Lucky Cat II
+2019	Lucky Cat III
+2020	Gold
+2021	Bites foes, spits funding
+2022	Gold Gulp: bites the nearest anomaly and spits 1 funding
+2023	Fortune: spits 2 funding each time
+2024	Boost: +1 bite damage per 30 funding you hold (max +4)
+2025	Sleepy Tapir
+2026	Sleepy Tapir I
+2027	Sleepy Tapir II
+2028	Sleepy Tapir III
+2029	Dream
+2030	Puts anomalies to sleep
+2031	Hypnosis: the two nearest anomalies sleep 2 s (not bosses)
+2032	Dream Eater: three at once, 1 energy per sleeper
+2033	Nightmare: four at once, sleepers also take damage
+2034	Lightning Deer
+2035	Lightning Deer I
+2036	Lightning Deer II
+2037	Lightning Deer III
+2038	Chain lightning
+2039	Bolt: strikes the nearest anomaly and chains to one more
+2040	Thunder: chains to three and dazes them
+2041	High-Voltage Arc: chains to five for more damage
+2042	Medicine
+2043	Parts +1
+2044	Luck · Specialty ready
+2045	Luo Chuan
+2046	Slicer
+2047	Flash Cut
+2048	Flash Cut cooldown −0.2 s
+2049	Dash toward your aim, hitting foes on the way, briefly invincible
+2050	Perfect dodges cut Flash Cut cooldown by 2 s
+2051	Lunge and release a pulse
+2052	In the last slice, it was already dawn.
+2053	Re-Cut
+2054	After Flash Cut ends, an afterimage slashes back along the path.
+2055	Counter Cut
+2056	A perfect dodge resets Flash Cut at once and adds 15 energy.
+2057	Ling Ge
+2058	Cytologist
+2059	Spot Spray
+2060	Bigger droplet rain, one more volley every two tiers
+2061	Lock the nearest enemy and drop three volleys of droplet rain
+2062	Can dodge twice in a row, lower HP
+2063	Step back half a pace and fan three jets
+2064	The last point lands on the plot. Tomorrow's lab meeting is saved.
+2065	Droplet rain rises to five volleys, each finding the nearest target again.
+2066	Through Flow
+2067	The dodge follow-up fires five piercing arrows with +2 damage.
+2068	Pan Shan
+2069	Engineer
+2070	Seismic Barrier
+2071	Guard lasts 0.12 s longer, wider recoil
+2072	Guard for 1.5 s, recoil on block, resonate at the end
+2073	Max HP +3, slower pace
+2074	Heavy strike in place, stunning close enemies
+2075	The alarm stopped. He put a service tag on every instrument.
+2076	Steady State
+2077	Guard lasts 2.4 s. Each successful block restores 1 HP.
+2078	Lysis
+2079	Wider resonance at the end, with a second heavy quake.
+2080	Su Xue
+2081	Cryo Researcher
+2082	Flash-Freeze Field
+2083	Field radius +6, one more cold wave every three tiers
+2084	Lay a field under nearby foes: four cold waves freeze them and slow bosses
+2085	+1 vs. frozen or slowed enemies
+2086	Fire six ice blades all around
+2087	The cold room door opened. The coffee that waited all night is still warm.
+2088	Cold Seal
+2089	Field 40% larger, six cold waves.
+2090	Crystal Crack
+2091	+2 more damage to frozen or slowed enemies; follow-ups slow.
+2092	Dash strike, briefly invincible. Cooldown
+2093	Lock a nearby foe and drop
+2094	 volleys of droplet rain, radius
+2095	Guard
+2096	 s, recoil radius
+2097	Field radius
+2098	,
+2099	 cold waves in all, bosses are slowed
+2100	Ready
+2101	Skill
+2102	Block
+2103	Armor
+2104	　(Growth
+2105	　(Evolved)
+2106	　Bond
+2107	Bond ·
+2108	 evolved into
+2109	 ate the supplies
+2110	Ten-Floor Speedrun
+2111	Splitting Cell Cluster
+2112	Exponential Growth
+2113	Ring Division
+2114	Cells form a ring, then leap to the locked point. Leave the center and wait for the outer ring to scatter.
+2115	Shorted Cable
+2116	Insulation Failure
+2117	Overload Jet
+2118	It spits one fire column, then pincers from both sides. Sidestep, then return to the middle.
+2119	Coolant Behemoth
+2120	Pipe Rupture
+2121	Two-Way Surge
+2122	The behemoth raises two tide walls. Follow the gap: the second wave is offset.
+2123	Bipolar Coil
+2124	Pulse Discharge
+2125	Triple Discharge
+2126	A warning lights underfoot; the ring closes after three beats. Keep moving.
+2127	Incubator Armor Beast
+2128	Overloaded Incubator
+2129	Shell Shock
+2130	The lid blocks attacks while shockwaves spread outward. Stay close to avoid the outer ring.
+2131	Prism Jellyfish
+2132	Total Reflection
+2133	Bent Light Path
+2134	It swaps places leaving a mirror image. Find where the two red beams cross and stand outside the angle.
+2135	Dropper Scorpion
+2136	Waste Leak
+2137	Stingers leave poison pools. Don't go back the same way.
+2138	Scorch Focuser
+2139	Focus Drift
+2140	Hot Dive
+2141	It unfolds its panels, ignites the target area, then dives along the red line. Watch the landing spot.
+2142	Ice Crystal Core
+2143	Freeze Alarm
+2144	Hex Freeze
+2145	Six ice ridges block the way; the second set is rotated half a step. Hide in the gaps of the last set.
+2146	Twin-Clamp Mantis
+2147	Rogue Robot Arm
+2148	Crossing Clamps
+2149	Two crossing slashes. Save a dodge after the first for the second.
+2150	Rotor Imbalance
+2151	Rotor Impact
+2152	Fluorescent Ghosting
+2153	Multiple Exposure
+2154	Air Patrol
+2155	Dive
+2156	Reverse Pumping
+2157	Splash
+2158	Never Saturated
+2159	Vacuum Collapse
+2160	Thermal Runaway
+2161	Cryo Lockdown
+2162	Shatter Quake
+2163	Data Source
+2164	Full Scan
+2165	The front breaks first, then cracks burst left and right. Retreat behind him.
+2166	Phantoms fire bullets at the locked point. Leave where the three phantoms meet, or swing to knock bullets back.
+2167	Leave the line when it takes off, avoid the ring when it lands, approach after it folds its wings.
+2168	The nozzle tracks your feet seven times. Walk the edge and keep a way out.
+2169	Devour rings close from outside in. Wait for the first to settle, then leave through the outer ring that's gone.
+2170	Five fire plumes sweep in turn. Go behind the wing, or cut back where one has passed.
+2171	The first shield chops straight down; side shockwaves come a bit later. Go behind, and stop attacking when the shield rises.
+2172	Eight beams light at once; the second round is rotated half a step. After the first fades, move onto an old beam path.
+2173	Heat Blast
+2174	Explodes in place on recall. Wait for enemies to gather.
+2175	Freeze
+2176	Constant slow in the field; recall freezes anomalies. Counters fast foes.
+2177	Shock
+2178	On recall, lightning bounces to two nearby enemies. Good for roaming.
+2179	Twin Detonation
+2180	Heat Blast also explodes where you stand. With a dodge-recall you hit both ends.
+2181	Reigniter
+2182	The recalled heat reignites twice in place for 2 damage each.
+2183	Expander
+2184	Field radius +50%; recall fires six ice blades.
+2185	Cryo Mark
+2186	Slowed or frozen enemies on the recall path take 4 more damage.
+2187	Lightning hits up to four enemies; the last bolt hits the first target again.
+2188	Battery Pack
+2189	Each charge lit strikes the nearest enemy in the field.
+2190	Echo
+2191	0.4 s after recall, an afterglow slashes along the same path again.
+2192	Wind Pressure
+2193	A dodge-recall that hits refunds one dodge.
+2194	Resetter
+2195	Each enemy the recall path passes cuts specialty cooldown by 0.7 s.
+2196	Interceptor
+2197	Recall erases enemy bullets on the way; each gives 4 energy.
+2198	Traction Field
+2199	Anomalies are slowly drawn to the probe's center, easy to line up.
+2200	Circulation Pump
+2201	A recall that hits two enemies or breaks a boss's guard resets the probe at once.
+2202	Night Mode
+2203	Recall at three bars: 0.6 s of invincibility and one extra bar.
+2204	Armor-Piercing Chip
+2205	Recalls break double boss guard and deal 5 more to elites.
+2206	Always On
+2207	The first three-bar recall each floor heals 1 HP.
+2208	Enemy speed +20%
+2209	Timed Clear
+2210	Enemy HP +15%
+2211	Lose no HP
+2212	Boss HP +15%
+2213	Break guard once
+2214	Dodge-Recall
+2215	Pierce
+2216	Probe
+2217	Recall
+2218	Recall
+2219	Guard Break  ·  Damage +40%
+2220	Promise broken
+2221	Stay unhurt
+2222	Guard broken
+2223	Task ·
+2224	Promise kept　Funding +12　Parts +2
+2225	　Probe upgrade available
+2226	Promise broken　Normal rewards kept
+2227	Retractable Cord
+2228	Cooldown after recall drops from 3.2 s to 2.63 s.
+2229	Spare Screws
+2230	Set out with 2 more parts each run.
+2231	Access Card
+2232	Perfect dodges cut specialty cooldown by 0.95 s.
+2233	Glass Slide
+2234	Perfect dodges remove 5 more boss guard.
+2235	Old Badge
+2236	One more shield on entering a Core Zone.
+2237	Compass
+2238	Two extra free rerolls each run.
+2239	Night 1　The Unsigned Figure
+2240	The centrifuge stopped, but a new figure appeared on screen. Tiny text in the corner reads 'Please wake me before tomorrow's lab meeting.'
+2241	Save the figure
+2242	Send it a reply
+2243	The file is named final_really_the_last_version. You already have seventeen.
+2244	The screen lit up. It replied with a coffee voucher.
+2245	Night 2　The Empty Desk
+2246	The window seat has been empty for half a year. Tonight its computer is on, and someone is revising our thrice-rejected paper.
+2247	Check the edit history
+2248	Check the author list
+2249	Every comment is timestamped one minute from now.
+2250	The last name looks familiar: Sample Zero.
+2251	Night 3　One Extra Well
+2252	I counted three times: the plate has one extra well. Each time I come close it draws a smiley, then turns back into a period when I leave.
+2253	Draw a smiley too
+2254	Step back twice
+2255	The smiley turned into a string of bubbles and ran upstairs along the screen.
+2256	A map appears on screen. It ends at the server room upstairs.
+2257	Night 4　Reviewer Comments
+2258	A fourth reviewer report sits in the inbox. It has one sentence: 'Please explain why someone cries here at two every morning.'
+2259	Admit it was you

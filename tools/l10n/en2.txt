@@ -1,0 +1,570 @@
+560	Precision Targeting
+561	See the weak spot:\nCrit multiplier +1
+562	Purge
+563	Anomalies below a certain HP\nare killed in one hit (not bosses)
+564	Threshold
+565	The last combo hit\nstuns the anomalies it hits
+566	First Strike
+567	Hitting unhurt anomalies\ndeals +2 damage
+568	Rapid Fire
+569	Each attack has a 25% chance\nto fire a droplet jet (+25% per level)
+570	Droplet Rain
+571	When a dodge ends\nfire a ring of arrows around you
+572	Piercing Drop
+573	Arrow damage +1
+574	Scatter
+575	Each spray\nfires one more
+576	Tracking
+577	Your arrows curve\nand chase anomalies on their own
+578	Strong Pierce
+579	Releasing a charged pulse\nadds a droplet jet on each side
+580	Surge
+581	Every few seconds a ring of water\nspreads from you, pushing anomalies away
+582	Shockwave
+583	Knockback +30%\nAnomalies knocked into others\nhurt both
+584	Pressure Field
+585	Hits have a chance to\ntrap the anomaly in a bubble
+586	Rehydrate
+587	Each cleared floor\nhas a 35% chance to heal 1 HP
+588	Vortex
+589	The last combo hit\nfirst pulls in nearby anomalies
+590	Vortex Pump
+591	Casting the ultimate sends a stream\nrushing the way you face
+592	Highlighter
+593	Anomalies you hit are 'marked'\nand take +1 damage from then on
+594	Collect
+595	After each kill\nattack damage +1 for 4 s
+596	Echo Summon
+597	Every few kills\nsummons an assistant to fight for you
+598	Suppress
+599	Elites and bosses enter\nwith 10% less HP
+600	Signal Absorb
+601	Elite kills heal 1 HP\nBoss kills heal fully
+602	Echo Gate
+603	Casting the ultimate\nsummons two assistants
+604	Cryo-Electric
+605	Lightning hitting frozen or slowed\nanomalies deals double damage
+606	Heat Convection
+607	Dodging ignites\nanomalies you brush past
+608	Conductive Slice
+609	The last combo hit\nalways calls a bolt
+610	Electro-Heat
+611	Where lightning strikes\na fire is left behind
+612	Cold Shield
+613	One more shield per floor\nWhen a shield breaks\nnearby anomalies freeze
+614	Bounty
+615	Anomalies killed by crits\ndrop 2 more funding
+616	Droplet Array
+617	Casting the ultimate\nfires two rings of arrows around you
+618	Ice Tide
+619	Water waves spread from you\nAnomalies hit by them\nare frozen
+620	Kills summon assistants\nAnomalies they touch catch fire
+621	High-Speed Jet
+622	While dodging, auto-fire three jets\nat the nearest anomaly
+623	Supply Feast
+624	Fully heal now
+625	Supplies
+626	Heal 2 HP
+627	Breakthrough
+628	Advance
+629	Complete
+630	|Card|
+631	Gear
+632	Joint
+633	Recruit
+634	's findings
+635	 · Complete
+636	Limit Band
+637	A limit band circles you\nlashing anomalies it touches
+638	Hover Pod
+639	All anomalies are held at floor start\nThey stay dazed 2.5 s longer
+640	Pressure Whip
+641	Damage +2 to elites and bosses
+642	Booster Boots
+643	Dodge goes further (+35%)
+644	Scope
+645	Every three attacks\nfire a droplet jet
+646	Anchor
+647	Things anomalies spit\nfly 35% slower
+648	Shield Cover
+649	Invincibility after a hit +60%
+650	Nutrient Pack
+651	On each new floor\nheal 1 HP
+652	Expense Card
+653	On each new floor\nfunding +10% (at least 2)
+654	Locator Pin
+655	The last combo hit\nrange +30%, damage +1
+656	Isolation Suit
+657	Max HP +1\nTraps, floor poison and fire\ncan't hurt you
+658	Spring Shoes
+659	Move speed +10%\nDodge cooldown −15%
+660	First-Aid Vial
+661	The first time each floor you drop to 1 HP\nheal 2 HP at once
+662	Cushion
+663	The first 'Reroll' each floor\nis free
+664	Echo Meter
+665	Fallen anomalies may\nscare nearby ones for 1 s
+666	Rotary Slicer
+667	Every 8 s a white flash\nslashes the anomaly with the most HP
+668	Polarizer
+669	Every 12 kills\ngives a shield (max 2)
+670	Fan
+671	Fan
+672	Fan out a mist: blows away anomalies\nin front and puts out bullets
+673	Waste Bottle
+674	Jar
+675	Pulls nearby anomalies together\nthen explodes
+676	Strap
+677	Rope
+678	Binds all nearby anomalies\nso they can't move
+679	Turbine
+680	Turb
+681	Run very fast for a while\nleaving a trail of fire
+682	Magnetic Ring
+683	Ring
+684	Throws a golden ring that bounces\nback and forth between anomalies
+685	Scanner
+686	Lens
+687	Reveals anomalies: they slow down\nand every hit hurts more
+688	Shield Dome
+689	Bell
+690	Invulnerable for a while\nAnomalies touching you are knocked back
+691	Impact Plate
+692	Seal
+693	An impact plate falls from above\nstunning a group of anomalies
+694	Combustion Chamber
+695	Dome
+696	Covers the nearest anomaly\nNine heat jets burn it for 3 s
+697	Cutting Table
+698	Grid
+699	Lays a cutting grid underfoot\nAnomalies inside keep taking cut damage
+700	Mirror Imager
+701	Clone
+702	The projector creates a clone\nthat chases enemies on its own
+703	Reminder
+704	Chime
+705	One shake: smoke, fire and sand\nEvery anomaly burns, slows and is dazed
+706	Reveal
+707	Overload Module
+708	Every hit deals +2\nCost: max HP −2
+709	High-Power Eyepiece
+710	Crit rate +25%\nCost: anomalies almost never drop supplies
+711	Budget Overdraft
+712	Double funding drops\nCost: half invincibility after a hit
+713	Swift Electrode
+714	Attack 30% faster\nCost: pulse 20% shorter
+715	Heavy Base
+716	Every hit deals +1, more knockback\nCost: move 15% slower
+717	Light Boots
+718	Move 25% faster, one more dodge stored\nCost: max HP −1
+719	All-In
+720	Finisher damage +3\nCost: attack 20% slower
+721	Overclocked Capacitor
+722	Energy builds twice as fast\nCost: max HP −1
+723	Crystal Shard
+724	Charge damage +4, charge 40% faster\nCost: normal hits deal −1 (min 1)
+725	Centrifuge Rotor
+726	Wall slams deal 3 more damage\nMore knockback
+727	Artifact Film
+728	One more dodge stored\nPerfect dodges shock nearby anomalies
+729	Bee Wing
+730	Move 15% faster\nDodge goes further
+731	Nozzle
+732	Anomalies below 12% HP are killed outright\nThrust damage +2
+733	Digestive Sac
+734	Supplies heal 1 more HP\nEach anomaly drops +1 funding
+735	Fire Plume
+736	Dodge leaves a fire trail\nAnomalies explode on death
+737	Ice Shield
+738	Every hit deals +1\nWhen hit, knock back and hurt nearby anomalies
+739	Growth Factor
+740	Max HP +1\nHeal 1 HP on each new floor
+741	Thermal Lens
+742	Crit rate +15%\nCrit damage +50%
+743	Waterproof Coating
+744	Two more shields at floor start
+745	Resonance Plate
+746	Finisher damage +1\nand stuns anomalies briefly
+747	Buffer Shell
+748	Max HP +1\nInvincibility after a hit +60%
+749	Polarizing Film
+750	Things anomalies spit fly 40% slower\nEnergy builds 30% faster
+751	Precision Tip
+752	+2 damage to unhurt anomalies\nAnomalies below 10% HP are killed outright
+753	Condenser Lens
+754	Charge 40% faster\nCharge damage +2
+755	Cryo Chip
+756	Anomalies you hit are slowed\n+2 damage to slowed or frozen anomalies
+757	Mechanical Clamp
+758	Attack 20% faster\nWider pulse fan
+759	Risk ·
+760	Boss Parts
+761	Skip the component\nTake 6 parts instead for instrument mods
+762	Parts
+763	Parts +6
+764	's component
+765	Boss Component
+766	Only by defeating
+767	 can you get it. Pick one of two.
+768	All components collected. Only parts this time.
+769	Prototype Room · High Risk, High Reward
+770	Each is strong, each has a cost. No take-backs.
+771	Microtome Blade
+772	Three-hit combo, third is a spin slash\nBalanced in every way
+773	A big pulse that passes through anomalies
+774	Glass Needle
+775	Three long straight thrusts\nThe third pierces a whole row
+776	Pierce
+777	Charge out needle-first, piercing a long row
+778	Dissecting Scissors
+779	Four very fast slashes\nShort reach: fight up close
+780	High-Speed Spin
+781	Spin while rushing, three full slashes
+782	Oscillator
+783	Slow, but every hit is heavy\nThe second slams the floor and stuns
+784	Resonance
+785	Leap and slam, stunning a wide area
+786	Multichannel Pipette
+787	Each swing throws a flying blade\nFight from afar; the third throws three
+788	Atomize
+789	Five flying blades fan out, blowing anomalies away
+790	Cell Scraper
+791	A wide, far-reaching sweep\n+1 damage per hit, but slow
+792	Boomerang Wave
+793	An energy wave flies out and returns, cutting both ways
+794	Magnetic Rod
+795	Long reach, and it pulls\nanomalies to your side
+796	Magnetize
+797	Pulls all nearby anomalies in front of you and binds them
+798	Pipette
+799	Sprays from afar, fast\nThe third jet hurts more and pierces
+800	Linear Jet
+801	One fast, painful arrow that pierces the whole room
+802	Micro Tweezers
+803	Five lightning-fast thrusts, crit rate +15%\nThe fifth is a lunge
+804	Blink
+805	Flash behind an anomaly and stab three times
+806	Basic Series
+807	Thermal Series
+808	Cryo Series
+809	Photoelectric Series
+810	Hot Knife
+811	Heat Wave
+812	Thermocouple
+813	Heat Pierce
+814	Heat Sealer
+815	Heat Spin
+816	Heat Press
+817	Vortex Blast
+818	Evaporator Manifold
+819	Flame Stream
+820	Hot Scraper
+821	Heat Boomerang
+822	Magnetothermal Rod
+823	Magnetothermal Pull
+824	Heat Gun
+825	Branding Tweezers
+826	Scorch Point
+827	Cryostat Blade
+828	Ice Line
+829	Cryo Probe
+830	Cold Pierce
+831	Cryo Scissors
+832	Cold Spin
+833	Cryo Grinder
+834	Sediment
+835	Cold Mist Manifold
+836	Ice Mist
+837	Defrost Shovel
+838	Avalanche
+839	Condenser Rod
+840	Cold Pull
+841	Cryo Gun
+842	Refraction
+843	Ice Tweezers
+844	Icebreaker
+845	Light Knife
+846	Arc
+847	Electrode Needle
+848	Piercing Discharge
+849	Electrocautery Scissors
+850	Electro Spin
+851	Ultrasound Probe
+852	Oscillate
+853	Spectral Array
+854	Split Beam
+855	Scan Plate
+856	Electric Ring
+857	Electromagnetic Coil
+858	Electric Net
+859	Fluorescent Spotter
+860	Pulse Beam
+861	Optical Tweezers
+862	Flash Blink
+863	Thermal
+864	Finishers and charges detonate flame seals under nearby foes
+865	Cryo
+866	Finishers and charges fire slowing ice blades to both sides
+867	Discharge
+868	Finishers and charges chase nearby foes with lightning
+869	Spin Slash
+870	Piercing Thrust
+871	Close Whirl
+872	Resonant Stun
+873	Triple Blade
+874	Wide Sweep
+875	Crowd Pull
+876	Piercing Shot
+877	Chasing Lunge
+878	-hit ·
+879	Finisher detonates flame seals
+880	Finisher adds two ice blades
+881	Finisher calls chasing lightning
+882	\"><span>Mod
+883	 · Parts
+884	Pop-up Lab Meeting
+885	A senior from the lab next door invites you to sit in. Ten minutes remain afterwards.
+886	Propose Collaboration
+887	Spend 10 funding\nGet a random finding
+888	Cost: 10 funding
+889	Not enough funding
+890	Exchange Ideas
+891	Full energy\nand heal 1 HP
+892	Full energy
+893	Funding Lottery
+894	The funding system pops up a lottery notice.
+895	Put in 5
+896	50% chance\nto get 15 back
+897	Cost: 5 funding
+898	Nothing happens…
+899	Put in 15
+900	Win\na piece of gear
+901	Cost: 15 funding
+902	Empty Desk
+903	A badge and an expense form sit on a shared desk.
+904	Register the Desk
+905	A comfy desk\nMax HP +1
+906	Claim the Expenses
+907	Get 18 funding\nbut lightning takes 1 HP
+908	Cost: 1 HP
+909	HP too low to dare
+910	Offline Cart
+911	A delivery cart hit the wall. Its screen flashes for help.
+912	Open and Repair
+913	Lose 1 HP\nIt gives you a rare finding
+914	HP too low
+915	Help It Up
+916	It fetches\n8 funding
+917	Stats Debate
+918	Two PhD students argue over a scatter plot.
+919	Listen In
+920	Inspiration: a random\nfinding you have goes up a level
+921	No finding can be upgraded yet
+922	Share Your View
+923	50% chance for gear\n50% chance to be fined 8 funding
+924	'No kibitzing!' You were fined
+925	Budget Adjustment
+926	The project manager lets you shift budget between health cover and equipment.
+927	Take More Night Shifts
+928	Max HP -1\nGet 30 funding
+929	Cost: max HP -1
+930	Max HP too low
+931	Request Time Off
+932	Spend 20 funding\nMax HP +1
+933	Cost: 20 funding
+934	Idle Instrument
+935	An old cabinet holds a prototype labeled 'still works'.
+936	Swap Instrument
+937	Swap to a random instrument\nDamage +1 this run
+938	Got '
+939	', damage +1
+940	Manual Tuning
+941	Lose 1 HP\nCrit rate +10%
+942	Crit rate +10%
+943	Worn Goggles
+944	A dusty pair of goggles lies on the desk.
+945	Polish the Lenses
+946	From now on each floor starts\nwith 1 more shield
+947	Shield +1 per floor
+948	Dismantle and Recycle
+949	14 funding falls\nout of the pieces
+950	Lost Assistant
+951	A tiny assistant circles at the door, unable to find its charger.
+952	Take It In
+953	From now on each floor starts\nwith an assistant fighting for you
+954	The assistant follows you
+955	Take It Back
+956	It leaves 10 funding\nYou heal 1 HP
+957	Spare Alloy
+958	The warehouse sent a light alloy block, probably another lab's wrong order.
+959	Reinforce Instrument
+960	This run\ndamage +1
+961	Damage +1
+962	Return to Warehouse
+963	Get 25 funding
+964	Annual Party Raffle
+965	The lab party raffle begins. The host says the win rate is 'significantly improved'.
+966	Put in 10 funding
+967	One time in three\nit becomes 30
+968	Lost…
+969	Bet 1 HP
+970	50% chance for a rare finding\n50% chance to lose HP for nothing
+971	Cost: may lose 1 HP
+972	Forgotten Notes
+973	Half a lab notebook full of annotations was left by the printer.
+974	Study the Notes
+975	Energy builds faster\n(25% faster)
+976	Energy gain +25%
+977	File Them Away
+978	Get 12 funding
+979	Trap
+980	Chest
+981	Speedrun: hold out
+982	 s
+983	Elite ·
+984	Boss defeated!
+985	Speedrun passed! Pick a portal
+986	Elite defeated! Pick a portal
+987	Anomalies cleared! Pick a portal
+988	Choice
+989	Storeroom · Take One Free
+990	A few pieces of gear lie in the chest. You can take only one.
+991	Emergency Care
+992	Heal to full
+993	HP is already full
+994	Fitness Supply
+995	Max HP +1
+996	Calibrate Instrument
+997	Attack 10% faster\nDodge recovers 15% faster
+998	Attacks and dodges are faster
+999	The supply cart just arrived. Show your badge for one item.
+1000	Reclaim Idle Funding
+1001	Upgrade Station · Advance
+1002	The equipment is free. Pick a finding you have and raise it one level for free.
+1003	 · Rare
+1004	The altar is empty
+1005	Give 1 max HP for a rare finding. Leave if you'd rather not.
+1006	 funding
+1007	Max HP +
+1008	Max HP -
+1009	' rose to level
+1010
+1011	|Route|
+1012	Pit
+1013	Pit: can't walk across, but a dodge flies over
+1014	You can't walk across, but a dodge flies over (fall short and you're pulled back, no damage). Pulses, arrows and bullets pass over it, and flying anomalies ignore it. Knock an anomaly in and it trips: it loses 20% HP and is stunned for a while.
+1015	Rubble
+1016	Cracked rock: breaks in three hits, may hide something
+1017	A cracked rock. Blocks the way and pulses like a wall, but breaks in three hits; blasts and charged moves break it at once. Sometimes it hides funding, and some rooms seal sample vials behind it.
+1018	Puddle: slows you inside; dodge is unaffected
+1019	Puddles in the Cell Culture Room, developer in the Imaging Room and coolant mist in the Server Room are all this kind: walkable, but you move slower inside, and so do anomalies. Dodges and flying anomalies are unaffected.
+1020	Hot fluid: standing in it scalds; hurry through or dodge
+1021	The 'puddles' in the Biothermal Lab are hot fluid. Stepping in doesn't hurt at once, but staying scalds you; dodging over is safe. Anomalies get scalded too, so lure them in.
+1022	Ice: slippery, hard to steer
+1023	The 'puddles' in the Cryo Sample Bank froze into ice. You don't slow down, but you slide: hard to stop, hard to turn. Don't brawl up close on ice.
+1024	Floor Spikes
+1025	Floor spikes: holes in the slab shoot spikes now and then; anomalies get hurt too
+1026	A slab with small holes that shoots spikes now and then. A ring lights up first: move away when you see it. Anomalies standing on it get hurt too. Traps stop once the floor is cleared.
+1027	Missed the ledge!
+1028	Fall
+1029	Fast
+1030	Runs very fast
+1031	Shld
+1032	The first three hits do nothing
+1033	Boom
+1034	Explodes after falling
+1035	Pois
+1036	Drips poison, leaves a big pool on death
+1037	Bolt
+1038	Drops a bolt on your head now and then
+1039	Heal
+1040	Heals itself when not hit for a while
+1041	Block
+1042	Shield broken
+1043	Stone Armor
+1044	Got it back!
+1045	It got away…
+1046	Stolen:
+1047	 funding!
+1048	It stole nothing
+1049	Thud!
+1050	Rage
+1051	Gulp!
+1052	Shield up
+1053	Sample Zero · Second Form
+1054	Sample Zero · Final Form
+1055	1
+1056	2
+1057	3
+1058	4
+1059	5
+1060	6
+1061	7
+1062	8
+1063	9
+1064	10
+1065	— Zone
+1066	 —
+1067	Fitness Training
+1068	Backpack
+1069	Start with 15 funding
+1070	Precision Machining
+1071	Crit rate +4%
+1072	Light Load
+1073	Move 4% faster
+1074	Slide Step
+1075	Dodge recovers 8% faster
+1076	Energy Circuit
+1077	Energy builds 10% faster
+1078	Fast Charge
+1079	Start with full energy
+1080	Startup Funding
+1081	Anomalies drop 8% more funding
+1082	Bulk Purchasing
+1083	Procurement items are 6% cheaper
+1084	Supply Cabinet
+1085	Anomaly supply drop chance +3%
+1086	Protective Suit
+1087	One more shield at floor start
+1088	Auto Supply
+1089	Heal 1 HP after defeating a boss
+1090	Sample Screening
+1091	The first 2 'Rerolls' each run are free
+1092	Collaboration
+1093	Start with a random finding
+1094	Toolbox
+1095	Start with a random passive gear
+1096	Come back from death once per run
+1097	First Steps
+1098	Reach floor 6
+1099	Enter the Fluorescence Imaging Room
+1100	Reach floor 11 (Zone 2)
+1101	Imaging Room Researcher
+1102	Thermal Lab Technician
+1103	Reach floor 21
+1104	Cold Storage Keeper
+1105	Reach floor 31
+1106	Server Room Login
+1107	Reach floor 41
+1108	Server Room Regular
+1109	Project Completed
+1110	Clear all fifty floors
+1111	Completion Expert
+1112	A Step Higher
+1113	Clear on difficulty 2 or higher
+1114	Unyielding
+1115	Clear on difficulty 5 or higher
+1116	Distinguished Researcher
+1117	Speedrun Success
+1118	Clear the ten-floor speedrun
+1119	Speedrun Ace
+1120	Time Flies
+1121	Clear fifty floors within 40 minutes
+1122	Timed
+1123	Quick Hands
+1124	Reach floor 11 within 8 minutes
+1125	Warm-Up
+1126	Clear 50 in one run
+1127	Anomaly Sweep
+1128	Clear 150 in one run
+1129	Full Clearance

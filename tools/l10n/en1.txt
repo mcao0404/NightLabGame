@@ -1,0 +1,560 @@
+0	Roaming Cell
+1	Glow Bubble
+2	Secretor
+3	Giant Cell
+4	Overheated Vesicle
+5	Bouncing Spore
+6	Cruising Particle
+7	Elastic Droplet
+8	Slime Blob
+9	Funding Black Hole
+10	Leaky Sac
+11	Binucleate
+12	Daughter Cell
+13	Hard-Shell
+14	Resonator
+15	Aiming Probe
+16	Blinker
+17	Repairer
+18	Filament
+19	Gel Block
+20	Runaway Centrifuge
+21	Artifact Amoeba
+22	Patrol Bee
+23	Rogue Pipeline
+24	Gluttonous Phagosome
+25	Flame-Plume Burner
+26	Fridge Guardian
+27	Sample Zero
+28	Standard Zone
+29	An ordinary floor
+30	Hazard Zone
+31	More and stronger anomalies\nPick twice after clearing
+32	Proliferation Surge
+33	A huge swarm rushes you\n+8 funding on clear
+34	Darkroom
+35	You only see a small circle\nAnomalies drop double funding
+36	Fault Zone
+37	Floor traps shoot spikes\nAnomalies get hurt too
+38	Endurance Zone
+39	Endless anomalies, survive 30 s\nPick twice after clearing
+40	Duel
+41	One very strong elite\nWin for guaranteed gear
+42	Core Zone
+43	The boss is waiting
+44	Lounge
+45	No anomalies\nSupplies to heal up
+46	Procurement
+47	No anomalies. Spend funding\non findings, gear and instruments
+48	Random Event
+49	No anomalies\nWhat awaits? Go and see
+50	Storeroom
+51	No anomalies\nTake one gear from the chest free
+52	Supply Station
+53	No anomalies\nFull heal, or toughen up
+54	Upgrade Station
+55	No anomalies\nUpgrade one finding for free
+56	Prototype Room
+57	No anomalies. Take one of three prototypes free\nStrong, but each has a cost
+58	Emergency Station
+59	No anomalies. Trade max HP\nfor a rare finding
+60	Cell Culture Room
+61	Incubator alarm: abnormal cells are roaming
+62	Puddle
+63	Fluorescence Imaging Room
+64	Glowing slime slows you. Avoid the lit areas
+65	Developer
+66	Slime
+67	Biothermal Lab
+68	Heating stage overload: red circles will erupt
+69	Hot Fluid
+70	Heat Jet
+71	Cryo Sample Bank
+72	Dodge falling ice. The floor is slippery
+73	Ice
+74	Falling Ice
+75	Bioinformatics Server Room
+76	Power fault: keep moving to dodge tracking arcs
+77	Coolant Mist
+78	High-Voltage Arc
+79	Fragile Slide
+80	Max HP is only 3, but every hit deals +2
+81	Gale
+82	Move 25% faster, dodge cooldown −30%
+83	High Risk, High Reward
+84	Start with 80 funding, max HP −1
+85	Iron Bones
+86	Max HP +3, but move 10% slower
+87	Generous Grant
+88	Start with two extra lab findings
+89	Back to Basics
+90	No advisor, no starting finding, but every hit deals +1
+91	Daily
+92	Idle
+93	Move
+94	Charge
+95	Ranged
+96	Attack
+97	Guard Break
+98	Melee Rush
+99	Dash into the pack, slash, then retreat.
+100	For players who like close-range combos
+101	Ranged Skirmish
+102	Chain dodges, spray on the run.
+103	For keeping distance and fighting on the move
+104	Block & Recoil
+105	Raise the shield to block and recoil nearby foes.
+106	High max HP, slower movement
+107	Freeze Control
+108	Slow first, then deal bonus damage.
+109	For controlling groups and picking them off
+110	Melee Combo
+111	Land full combos up close, clear with pulses.
+112	Rapid basic attacks
+113	Dodge Counter
+114	Pass through the pack, then turn and strike.
+115	Agile positioning
+116	Chain Discharge
+117	Let arcs jump through dense packs.
+118	Crowd clearing
+119	Burn & Detonate
+120	Ignite an area, then clear with chain explosions.
+121	Sustained damage
+122	Freeze Bonus
+123	Freeze enemies, then focus them down.
+124	Crowd control
+125	Shield & Heal
+126	Block with shields, outlast with healing.
+127	Steady survival
+128	Funding Boost
+129	Collect more funding, turn savings into damage.
+130	Resource building
+131	Ultimate Charge
+132	Charge faster, cast the ultimate often.
+133	Skill cycling
+134	Crit Reaper
+135	Heavy hits break guard, finish off the weak first.
+136	Single-target burst
+137	Ranged Pierce
+138	Keep distance and pierce a whole row.
+139	Ranged damage
+140	Push-Pull Control
+141	Push foes away with waves to make room.
+142	Distance control
+143	Mark & Summon
+144	Mark a focus target and let assistants swarm it.
+145	Summoned help
+146	Attack damage +1
+147	Attack interval −15%
+148	Pulse range +20%
+149	Pulse 40° wider
+150	Crit rate +15%
+151	Finisher adds a pulse
+152	Move speed +12%
+153	Dodge cooldown −25%
+154	Dodge follow-up damage +2
+155	Perfect dodge shocks nearby foes
+156	Dodge twice in a row
+157	Brief attack speed after dodge
+158	Discharge on dodge landing
+159	Hits arc to a nearby foe
+160	Lightning briefly roots
+161	Consecutive hits call lightning
+162	Ultimate shocks the whole room
+163	Moving stores charge for a lightning hit
+164	Hits ignite the target
+165	Dodge leaves a fire trail
+166	Burning foes spread fire on death
+167	Charged hit triggers a blaze
+168	Kills cause explosions
+169	Fireballs fall periodically
+170	Charged pulse freezes foes
+171	Hits slow
+172	Damage +1 to chilled foes
+173	Ultimate freezes the whole room
+174	Perfect dodge freezes nearby foes
+175	Companion freezes foes periodically
+176	Max HP +1, heal 1
+177	Heal on accumulated kills
+178	Supply drop rate +12%
+179	Gain a shield on entry
+180	Revive once at half HP
+181	Supplies heal extra and add a shield
+182	Funding drops +30%
+183	Gain 2 funding per floor
+184	Cheaper shopping and rerolls
+185	Saved funding boosts damage
+186	Picking up funding auto-counters
+187	Sample vials always drop funding
+188	Energy gain +35%
+189	Faster, stronger charge
+190	Ultimate adds three flying blades
+191	Active gear cooldown −20%
+192	Full energy boosts damage, ultimate heals
+193	Active gear power +1 tier
+194	More knockback, wall-slam damage
+195	Patrol dog chases on its own
+196	Crit multiplier +1
+197	Instantly kill weak minions
+198	Finisher stuns the target
+199	Damage +2 to full-HP foes
+200	Attacks may add droplets
+201	Ring spray when a dodge ends
+202	Spray damage +1
+203	One extra jet per spray
+204	Sprays home in
+205	Charge sprays to both sides
+206	Periodically knock back nearby foes
+207	Stronger knockback and collision damage
+208	Hits may trap the target
+209	Clearing a room may heal
+210	Finisher pulls in nearby foes
+211	Ultimate releases a water stream forward
+212	Marked targets take +1 damage
+213	Brief damage boost after a kill
+214	Accumulated kills summon assistants
+215	Elites and bosses start with −10% HP
+216	Heal on defeating an elite or boss
+217	Ultimate summons two assistants
+218	Lightning deals double to chilled foes
+219	Dodge ignites foes along the way
+220	Finisher always calls lightning
+221	Lightning leaves a fire zone
+222	Shield on entry, freeze when it breaks
+223	Crit kills drop extra funding
+224	Ultimate adds two spray volleys
+225	Waves freeze foes
+226	Kills summon igniting assistants
+227	Dodge auto-fires three jets
+228	Orbits and strikes nearby foes
+229	Delays enemy actions on entry
+230	Damage +2 to elites and bosses
+231	Dodge distance +35%
+232	Every third hit adds droplets
+233	Enemy projectile speed −35%
+234	Invincibility after hit +60%
+235	Heal 1 HP per floor
+236	Funding +10% per floor
+237	Finisher deals more and reaches further
+238	HP +1, immune to floor hazards
+239	Faster, shorter dodge cooldown
+240	Heal on first near-death each floor
+241	First reroll each floor is free
+242	Kills may daze nearby foes
+243	Periodically hits the highest-HP foe
+244	Gain a shield every 12 kills
+245	Blows foes back and clears bullets
+246	Pulls in nearby foes, then explodes
+247	Roots surrounding foes
+248	Speed up and leave fire behind
+249	Throws a bouncing magnetic ring
+250	Slows foes and weakens their defense
+251	Brief invincibility, knocks foes back
+252	Area smash and stun
+253	Keeps burning the nearest foe
+254	Constant slicing underfoot
+255	Summons a clone to fight
+256	Burns, slows and stuns the whole room
+257	Damage +2, max HP −2
+258	Crit +25%, very few supplies
+259	Double funding, half hit invincibility
+260	Faster attacks, shorter pulse
+261	Damage +1, move speed −15%
+262	Faster with more dodges, max HP −1
+263	Finisher +3, attacks 20% slower
+264	Double charge, max HP −1
+265	Stronger charge, basic damage −1
+266	Wall-slam damage, stronger knockback
+267	Extra dodge, perfect-dodge counter
+268	More move speed and dodge distance
+269	Stronger thrust, finishes off the weak
+270	More supplies and funding
+271	Dodge leaves fire, kills explode
+272	Attack +1, recoil when hit
+273	Max HP +1, heal each floor
+274	More crit rate and crit damage
+275	Two shield layers each floor
+276	Finisher +1 with stun
+277	HP +1, longer invincibility
+278	Slower enemy bullets, faster charging
+279	Bonus at full HP, executes the weak
+280	Faster charge, charge damage +2
+281	Hits slow, bonus vs. chilled
+282	More attack speed and pulse width
+283	Floating blades chase, converge at the end
+284	Afterimage slashes; rush adds a piercing cut
+285	Time your block, counter along the line
+286	Three droplet volleys, the rest focus fire
+287	Five stacked scatter volleys, detonate at the end
+288	Dodge adds rays; finisher pierces the row
+289	Seal blocks one hit; finisher knocks foes back
+290	Block and recoil; can stop projectiles
+291	Dodge adds rifts; finisher detonates them all
+292	Frost under nearby foes, then an ice tide
+293	Gather foes in an ice field; longer stay, more damage
+294	Hitting chilled foes bounces ice mirrors; finisher focuses
+295	Spin slash damage +2, bigger area
+296	Basic attacks carry a small pulse
+297	Every 10 hits release 6 flying blades
+298	Dodging through foes deals 2 damage
+299	Store one more dodge, go further
+300	Pass-through damage +3, whirlwind on landing
+301	Lightning damage +1, range +30%
+302	Storm cloud strikes every 3 s
+303	Lightning damage +1 more, strikes twice
+304	Burn and blast damage +1, blast radius +30%
+305	A fire ring ignites nearby foes
+306	Fire damage +2 more, burning foes always explode
+307	Freeze lasts 50% longer, frozen foes shatter
+308	Freeze foes at start, +2 damage to chilled
+309	25% freeze chance per hit (bosses are slowed)
+310	One more shield per floor, recoil when hit
+311	Max HP +2 and full heal, heal 1 per floor
+312	Damage +3 at full HP or shielded, one more rescue
+313	Kills give +1 funding, heal 1 per 20 collected
+314	Spend 15 funding to block 1 damage when hit
+315	Kills give +1 more funding and throw three coin darts
+316	Regain 40 energy after ultimate, reset gear cooldown
+317	Energy regenerates in combat, ultimate power +2
+318	Ultimate calls two clones
+319	Wall slams cause shockwaves, the dog bites twice
+320	Crit rate +15%, crits stun
+321	Finisher always crits, bigger area, damage +2
+322	Ranged damage +1, hits briefly root
+323	Spray chance +25%, pierces two more targets
+324	Every attack sprays, two extra jets
+325	Wave damage +1, hits slow
+326	Wave damage +1 more, bigger and more often
+327	An orbiting stream knocks back and hurts foes
+328	Assistant damage +1, marked foes take more
+329	Start with two assistants, up to five
+330	Assistant damage +2 more, marked foes become assistants
+331	Dodge can cross pits
+332	Blocks movement; a charged hit shatters it
+333	Slows both sides; dodge is unaffected
+334	Standing in it hurts; lure foes in
+335	You slide: turn early
+336	Leave when the floor lights up; spikes hurt foes too
+337	Three-hit combo, spin finisher
+338	Three straight thrusts, piercing finisher
+339	Four fast slashes up close
+340	Heavy hits stun nearby foes
+341	Ranged fan volleys
+342	Wide, slow sweep
+343	Pulls foes in from range
+344	Three ranged shots, piercing finisher
+345	Five quick thrusts, great at crits
+346	Instrument Mod +
+347	Spits slowing threads; basic attacks can intercept
+348	Steals funding on contact; knock it down for double back
+349	Night
+350	 · Night shift log
+351	Off
+352	Snd
+353	— D U E L —
+354	Prof. Lin
+355	Optical Imaging
+356	Tunes melee performance\nCombos, pulses, flying blades
+357	Fine Cut
+358	Spin slash damage +2, bigger area
+359	Pulse
+360	Every attack\ncarries a small pulse
+361	Auto-Slicer
+362	Every 10 hits, 6 flying blades\nfly out to clear on their own
+363	Prof. Ye
+364	Fluid Dynamics
+365	Run fast, dodge smart\nHurt foes by dodging through them
+366	Quick Shift
+367	Dodging through an anomaly slashes it (2 damage)
+368	Accelerator
+369	Store one more dodge\nand dash further
+370	Cyclone
+371	Dodge-through damage +3\nA whirlwind on landing pulls anomalies in and cuts them
+372	Dr. Fu
+373	Electrophysiology
+374	Lightning jumps between anomalies\nIt strikes even if you stand still
+375	Dual Electrode
+376	All lightning damage +1, range +30%
+377	Storm Cloud
+378	A storm cloud follows overhead\nStrikes automatically every 3 s
+379	Strong Discharge
+380	All lightning damage +1 more\nEvery bolt strikes twice
+381	Prof. Zhu
+382	Thermobiology
+383	Once it burns it won't stop\nBurns and blasts chain together
+384	Overheat
+385	Burn and blast damage +1, blast radius +30%
+386	Heat Ring
+387	A ring of fire circles you\nBurns and ignites nearby anomalies
+388	Reignite
+389	Burn and blast damage +2 more\nBurning anomalies always explode on death
+390	Prof. Leng
+391	Cryobiology
+392	Freeze, slow\nthen clean up at leisure
+393	Deep Cold
+394	Freeze duration +50%\nFrozen anomalies shatter on death, hurting those nearby
+395	Pre-Chill
+396	Anomalies start each floor frozen\n+2 damage to frozen or slowed anomalies
+397	Absolute Zero
+398	Each hit has a 25% chance\nto freeze (bosses are slowed)
+399	Prof. Xu
+400	Tissue Repair
+401	Staying alive is what counts\nHP, shields, healing
+402	Reinforced Layer
+403	One more shield per floor; getting hit knocks anomalies back
+404	Regeneration
+405	Max HP +2 and full heal\nHeal 1 on each new floor
+406	Repair Cycle
+407	Attack damage +3 at full HP or shielded\nGain one more emergency rescue
+408	Director Jin
+409	Research Admin
+410	Funding raises attack speed\nThe more funding, the stronger
+411	Grant
+412	Each anomaly drops +1 funding\nHeal 1 per 20 funding picked up
+413	Insurance
+414	When hit, spend 15 funding\nto cancel 1 damage
+415	Full Reimbursement
+416	Each anomaly drops +1 more funding\nFallen anomalies scatter 3 coin darts
+417	Dr. Tang
+418	Instrument R&D
+419	Ultimate and gear used more often\nThe ultimate is your main weapon
+420	Fully Charged
+421	Regain 40 energy right after the ultimate\nActive gear cools down instantly too
+422	Self-Charge
+423	Energy slowly rises in combat\nUltimate power +2
+424	Parallel Computing
+425	Casting the ultimate\ncalls two clones to fight with you
+426	Prof. Gu
+427	Microanalysis
+428	Heavy hits, crits, kills\nplus a patrol dog
+429	Triangulation
+430	Wall-slammed anomalies burst a shockwave\nThe chase dog bites twice each time
+431	High-Power Lens
+432	Crit rate +15%\nCrits stun anomalies
+433	Max Magnification
+434	The last combo hit always crits\nBigger area, damage +2
+435	Dr. Ji
+436	Auto-Spotting
+437	Arrows rain as you attack\nFight from far away
+438	Direct Shot
+439	Arrow damage +1\nHit anomalies are pinned for a moment
+440	Transmission
+441	Spray chance per attack +25%\nArrows pierce 2 more anomalies
+442	Nine-Shot
+443	Every attack sprays\nwith two extra arrows
+444	Dr. Lan
+445	Microfluidics
+446	Waves push anomalies around\nNothing gets close
+447	Wave Crest
+448	All wave damage +1\nAnomalies hit by water are slowed
+449	Counterflow
+450	All wave damage +1 more\nYour surge is bigger and more frequent
+451	Flow Core
+452	A stream circles you\nKnocks back and hurts anomalies it touches
+453	Prof. Yan
+454	Data Science
+455	Mark, collect\nand send assistants to fight for you
+456	Shock Strike
+457	Assistant damage +1, they last longer\nAnomalies you hit are 'marked': they take +1 damage
+458	Echo
+459	Start each floor with two assistants\nUp to 5 assistants at once
+460	Signal Source
+461	Assistant damage +2 more\n'Marked' anomalies always become assistants on death
+462	Sharpen
+463	Attack damage +1
+464	Quick Slice
+465	Attack interval −15%
+466	Extended Range
+467	Sweep
+468	Pulse fan 40° wider
+469	Weak Point
+470	Crit rate +15%\nCrits deal double damage
+471	Multi-Pulse
+472	The last combo hit\nreleases an extra flying pulse
+473	Speed Up
+474	Move speed +12%
+475	Clean & Quick
+476	Dodge cooldown −25%
+477	Slide Counter
+478	Dodge follow-up damage +2\n(attack right after dodging)
+479	Leverage
+480	Triggering a 'Perfect Dodge'\nalso shocks nearby anomalies
+481	Bounce Back
+482	Store two dodges\nand chain them
+483	Tailwind
+484	For 2 s after a dodge\nattack 20% faster (+20% per level)
+485	Electrode
+486	Discharge when a dodge ends\nhurting nearby anomalies
+487	Chain Lightning
+488	When an attack hits, an arc jumps\nto another anomaly nearby\n(one more jump per level)
+489	Paralysis
+490	Anomalies hit by lightning\nare paralyzed for a moment
+491	Electric Chain
+492	Every few hits, a bolt\nstrikes that anomaly\n(more often with levels)
+493	The ultimate calls high-voltage arcs\nstriking every anomaly in the room
+494	Static
+495	Walking builds static; when full\nyour next hit brings a bolt
+496	Ignite
+497	Anomalies you hit\nburn and keep losing HP
+498	Heat Cloud
+499	Dodging leaves a trail of fire\nthat burns anomalies stepping on it
+500	Diffusion
+501	Burning anomalies spread fire\nto nearby ones on death
+502	Thermal Wave
+503	When a charged pulse hits its first anomaly\nit bursts into fire
+504	Chain Blast
+505	Anomalies explode on death\nhurting those nearby
+506	Spark
+507	Every few seconds a fire meteor\ncrashes onto an anomaly
+508	Ice Core
+509	Charged pulses freeze\nanomalies for a while
+510	Cool Down
+511	Anomalies you hit\nare slowed (more per level)
+512	Ice Shatter
+513	Hitting frozen or slowed anomalies\ndeals +1 damage
+514	Condensation
+515	Casting the ultimate\nfreezes every anomaly in the room
+516	Ice Crystal
+517	Triggering a 'Perfect Dodge'\nalso freezes nearby anomalies
+518	Moon Rabbit
+519	A moon rabbit follows you\nand freezes an anomaly now and then
+520	Thicker Protection
+521	Max HP +1\nand heal 1 HP
+522	Energy Recovery
+523	Every certain number of kills\nheals 1 HP (faster with levels)
+524	Supply Boost
+525	Anomaly supply drop chance +12%
+526	Safety Barrier
+527	Start each floor with a shield\nthat blocks one hit
+528	Emergency Rescue
+529	Revive once when you fall\nwith half your HP
+530	Repair Signal
+531	Supplies heal 1 more HP\nand give a shield
+532	Funding Bonus
+533	Anomalies drop +30% funding
+534	New Income
+535	On each new floor\nget 2 funding free
+536	Bargaining
+537	Procurement and instrument racks 20% cheaper\n'Reroll' costs 1 less funding
+538	Key Grant
+539	For every 15 funding you hold\nattack damage +1 (one more tier per level)
+540	Coin Shot
+541	Each funding you pick up\nsends a coin dart at the nearest anomaly
+542	Unboxing Prize
+543	Sample vials always hold funding\n(+1 per level)
+544	Capacitor Board
+545	Energy gain +35%\n(ultimate comes faster)
+546	Recharge
+547	Charge 25% faster\nCharged pulse damage +1
+548	Parallel Slicing
+549	The ultimate adds 3 flying blades
+550	Reactor
+551	Active gear cooldown −20%
+552	Energy Core
+553	At full energy, attack damage +1\nCasting the ultimate heals 1 HP
+554	Gear Tuning
+555	Active gear power\ncounts as one tier higher
+556	Mechanical Impact
+557	More knockback\nWall-slam damage +1
+558	Chase Dog
+559	A patrol dog follows you\nand bites anomalies on its own\n(more often with levels)

@@ -1,0 +1,553 @@
+2260	Point at the coffee machine
+2261	It added a line below: 'Me too.'
+2262	The coffee machine coughed and served two hot chocolates.
+2263	Night 5　Unattended
+2264	On the camera, someone turned on the emergency lights one by one the night of the blackout. At one-tenth speed you can see it: a round little cell.
+2265	Find the first light
+2266	Find the last light
+2267	The first was at your desk. You were asleep that day, still holding a pen.
+2268	The last was at the server room door, lighting the emergency exit.
+2269	Night 6　Co-First Author
+2270	Sample Zero asked to speak at lab meeting. I turned on the projector and the wall showed one line: 'I want to see the lab in daytime.'
+2271	Open the blinds
+2272	Take it to the rooftop
+2273	Morning light fell on the unsigned figure. The author line now holds our three names.
+2274	When the sun rose, it forgot to remind us to save our data for the first time.
+2275	Finish one run attempt
+2276	Land a perfect dodge, or return twice in total
+2277	Break a boss's guard once, or return three times in total
+2278	Defeat two bosses, or return four times in total
+2279	Clear any route, or return five times in total
+2280	Have something hot first. Tonight someone used my badge to open all five Lab Zones. I was here the whole time, and the badge never left me.
+2281	, the table upstairs argued all night, betting you can't beat Sample Zero. I bet on you. Tomorrow's coffee is on me.
+2282	's moves: I've noted them.
+2283	One recall through
+2284	 enemies? The cable is throwing sparks. I'll get you a new one.
+2285	True to your word: you kept
+2286	 promises on the way. I put it in the lab meeting report.
+2287	Forgot the probe again? Throw it behind the enemies, wait for them to chase you, and dodge once to recall it.
+2288	You dodged
+2289	 times. Next time, pass through right when the boss strikes to break its guard.
+2290	, floor
+2291	: I heard the alarm from here. Change your lab coat. Your coffee is still warm.
+2292	Ending · Co-First Author　On the seventh morning the institute received a preprint. In the author line, Sample Zero insisted on listing you and Xiaoman jointly first.
+2293	Ending · Day Shift Request　A third badge joined the door system. In the photo, a little cell squints, smiling in sunlight for the first time.
+2294	Slice Array
+2295	Converge
+2296	Floating blades chase foes in turn. Press ultimate again and the rest converge on nearby foes.
+2297	Chase
+2298	Repeat Exposure
+2299	Joint Slash
+2300	Three afterimages slash in turn. A dodge or Flash Cut adds a piercing cut, up to three. They surround at the end.
+2301	Dodge or Flash Cut
+2302	Single-Frame Cut
+2303	Cut
+2304	Blocking a first hit or a perfect dodge fills it. Cut along the white line; reading the move refunds Flash Cut and dodge.
+2305	Block or perfect dodge
+2306	High-Throughput Spotting
+2307	Starfall
+2308	Lock a nearby foe and drop three droplet volleys; the rest bombard around the target at the end.
+2309	Lock nearby foe
+2310	Multi-Target Tracking
+2311	Volley
+2312	Five droplet volleys chase three foes. Stack up to three marks with ranged hits or Spot Spray, then detonate each at the end.
+2313	Ranged hit or Spot Spray
+2314	Straight Through Flow
+2315	Aim a long line and store arrows. Each dodge adds a parallel jet, up to three. The finisher pierces the row.
+2316	Dodge adds arrows
+2317	Oscillating Field
+2318	A seal moves with you, blocks one hit, and knocks foes back at the end.
+2319	Stay near the pack
+2320	Resonant Barrier
+2321	Oscillation Echo
+2322	Open a reinforced layer that blocks damage and nearby projectiles. Each block recoils, boosting the echo up to three times.
+2323	Block or stop bullets
+2324	Tomography
+2325	Plow a rift forward. A dodge landing or Shock Strike opens another. All rifts burst at the end.
+2326	Dodge or Shock Strike
+2327	Cryo Shock
+2328	Cold Wave
+2329	Frost falls under nearby foes; the finisher raises an ice tide in place.
+2330	Hold the frost core
+2331	Cold Trap
+2332	Frozen River
+2333	A cold zone gathers anomalies. Throwing the probe moves it. The longer foes stay, the harder the finisher hits.
+2334	Throw probe to move field
+2335	Six-Face Refraction
+2336	Shattered Mirror
+2337	Six ice mirrors follow you. Hitting chilled foes fires bouncing shards; the rest focus fire at the end.
+2338	Hit chilled foes
+2339	Flash Cut hit, dodge follow-up or perfect dodge
+2340	Hit a starred distant foe, or land Spot Spray
+2341	Block, close finisher or dodge heavy strike
+2342	Hit chilled foes directly, or land the Freeze Field
+2343	Slice
+2344	A blade pierces along the charge direction
+2345	Twin blades stab from both sides of the target
+2346	A blade wheel sweeps close enemies
+2347	Flying blades cross at the frost core
+2348	Refund one dodge
+2349	Push nearby foes away, refund one dodge
+2350	Pull foes to you, shorten Shock Strike cooldown
+2351	Pull foes into the frost core, spread cold
+2352	Add a lightning slash that jumps to a neighbor
+2353	Ranged shots conduct to up to four targets
+2354	A lightning ring shocks foes and breaks extra guard
+2355	Chilled foes detonate cryo-electricity, hitting neighbors
+2356	Heat Shock
+2357	Ignite a line along the path
+2358	Leave three blazes at the landing spot
+2359	Spread a heat ring underfoot
+2360	Ice and fire merge into a second blast
+2361	Deep Freeze
+2362	Freeze foes around you, shorten Flash Cut cooldown
+2363	Ice arrows pin distant foes and splash cold
+2364	Freeze nearby foes, gain brief guard
+2365	Ice shatters, extending the Freeze Field one wave
+2366	Every third time heal 1 HP; guard after dodge
+2367	Every third time heal; gain two charge bars
+2368	Every third time heal and gain brief guard
+2369	Every third time heal; cold suppresses nearby foes
+2370	Allocation
+2371	Every second time gain funding; a coin blade pierces
+2372	Every second time gain funding; tokens track three foes
+2373	Every second time gain funding; coins resonate
+2374	Every second time gain funding; cryo tokens burst
+2375	Extra energy, shorter Flash Cut cooldown
+2376	Extra energy, shorter Spot Spray cooldown
+2377	Extra energy, shorter Shock Strike cooldown
+2378	Extra energy, charges the probe at once
+2379	Next hit crits, extra guard break
+2380	Snipe the weakest; ranged shots maim the wounded
+2381	Daze nearby foes, strong guard break
+2382	Shattered ice maims chilled foes; next hit crits
+2383	Spotting
+2384	One droplet jet backward and one forward
+2385	Three jets chase the same distant foe
+2386	Spray in eight directions
+2387	Droplet rain around chilled foes
+2388	Surge Flow
+2389	A wave rises around you, pushing foes away
+2390	A surge at the landing spot pushes foes from the center
+2391	Pull foes in front; a water quake breaks guard
+2392	A tide gathers foes and freezes anomalies
+2393	Trace Back
+2394	An afterimage strikes and summons an assistant
+2395	Faults the target; a shadow chases it
+2396	Summon a shadow that draws nearby foes
+2397	Summon a shadow and mark the whole cold zone
+2398	Each opening gives 5 extra energy
+2399	End
+2400	Tap Ult at full energy
+2401	Tap 'End' again to finish early; it releases automatically when time runs out
+2402	Left
+2403	Funding +1
+2404	Read
+2405	Sticky
+2406	Move speed −30%
+2407	Stall
+2408	Dodge distance −38%
+2409	Bad Contact
+2410	Energy gain halved
+2411	Corrosion
+2412	Instrument damage −1
+2413	Repair Block
+2414	Cannot heal
+2415	Lag
+2416	Attack interval +35%
+2417	Leakage
+2418	Lose 3 energy per second
+2419	Damping
+2420	Charge time +55%
+2421	Defocus
+2422	Random crit rate drops to zero
+2423	Drag
+2424	Dodge recovers 60% slower
+2425	Probe Lost
+2426	Cooldown after recall +2 s
+2427	Specialty Lock
+2428	Specialty cooldown +2 s
+2429	Brittle
+2430	The next HP loss takes 1 extra, then this ends
+2431	Deduction
+2432	Each dodge costs 2 funding, down to zero
+2433	Discharge Loss
+2434	Each recall loses 12 energy
+2435	Distraction
+2436	Specialty costs 12 energy; still casts if short
+2437	Stutter
+2438	Specialty cooldown gains 0.45 s per second
+2439	Cooling Fault
+2440	Probe cooldown gains 0.5 s per second
+2441	Reverse Power
+2442	Lose 6 energy on hit
+2443	Anomalous Repair
+2444	Heals nearby wounded enemies 1 HP per second
+2445	Shield Leak
+2446	Lose 1 shield per second
+2447	Short Circuit
+2448	Chips cannot trigger
+2449	Core Offline
+2450	Core temporarily disabled
+2451	Signal Boost
+2452	Nearby enemy bullets are 35% faster
+2453	Retrograde
+2454	Move 26% slower when approaching enemies
+2455	Load
+2456	Dodge recovery +42%
+2457	Short Supply
+2458	Each heal restores 1 less HP
+2459	Low Battery
+2460	Instrument damage −1 below half energy
+2461	Open Circuit
+2462	No energy gain for 3 s after recall
+2463	Power Drain
+2464	Each dodge loses 6 energy
+2465	Clawback
+2466	Lose 5 funding when you lose HP
+2467	Linked Fault
+2468	Every HP loss adds an anomaly for 9 s
+2469	Probe Timeout
+2470	Probe cooldown doubled
+2471	Frequency Shift
+2472	Every 4 s move speed switches between normal and 70%
+2473	Resource Hog
+2474	Specialty cooldown +65%
+2475	Overcharge
+2476	Attack interval +30% above half energy
+2477	Bias
+2478	No random crits above half HP
+2479	Tracking Arc
+2480	Every 3 kills call a delayed bolt underfoot
+2481	Tonic Failure
+2482	Tonics still remove anomalies, but their own effect fails
+2483	Projection Residue
+2484	Each specialty leaves a dangerous ring in place
+2485	Overspend
+2486	Lose 1 funding per kill
+2487	System Noise
+2488	Every 8 s catch a short anomaly
+2489	Ballistic Boost
+2490	Enemy bullets start 26% faster
+2491	Chip Sleep
+2492	Chip cooldown extended to 12 s
+2493	Anomalous Regrowth
+2494	Nearby enemies heal 1 HP every 3 s
+2495	Cap Overdraft
+2496	Each ultimate removes all shields
+2497	Recoil
+2498	Slowed 32% for 2 s after a charged attack
+2499	Error Buildup
+2500	Perfect dodges no longer clear anomalies
+2501	Restore
+2502	Restore 2 HP
+2503	Guard
+2504	Gain 2 temporary shields
+2505	Gain 35 energy
+2506	Agility
+2507	Refill dodges and reset specialty
+2508	Reset
+2509	Reset the probe and gain 15 energy
+2510	Barrier
+2511	Invincible for 2.5 s
+2512	Move speed +35%
+2513	Boost
+2514	Instrument damage +2
+2515	Combo
+2516	Basic attack interval −28%
+2517	Heal 1 HP every 3 s
+2518	Backflow
+2519	Restore 4 energy per second
+2520	Precision
+2521	Random crit rate +35%
+2522	Thrust
+2523	Dodge recovers 45% faster
+2524	Probe Cooldown
+2525	Probe cooldown halved
+2526	Specialty Cooldown
+2527	Specialty cooldown halved
+2528	Purify
+2529	Immune to new anomalies
+2530	Shockwave
+2531	Deal 6 damage to nearby enemies
+2532	Remove 25 boss guard and gain 1 shield
+2533	Stun
+2534	Stun nearby anomalies for 2.5 s
+2535	Bullet Clear
+2536	Clear enemy bullets and gain 10 energy
+2537	Charge time halved
+2538	Wake
+2539	Chip ready at once, dodges refilled
+2540	Emergency
+2541	Restore 1 HP and gain 1 shield
+2542	All-Round
+2543	Recall, specialty and chip all ready
+2544	Charged attack
+2545	Cast ultimate
+2546	Use specialty
+2547	Rest
+2548	Restore 1 HP
+2549	Peak
+2550	Gain 1 shield
+2551	Tide
+2552	Gain 15 energy
+2553	Shade
+2554	Refill dodges
+2555	Nearby foes take 4 lightning damage
+2556	Snow
+2557	Close anomalies are stunned 1.2 s
+2558	Clear enemy bullets
+2559	Probe cooldown −2 s
+2560	Star
+2561	Specialty cooldown −2 s
+2562	Rift
+2563	Remove 12 boss guard; nearby foes take 2 damage
+2564	Plume
+2565	Invincible for 0.6 s
+2566	Edge
+2567	Instrument damage +2 for 3 s
+2568	Dodge
+2569	Chip
+2570	. Cooldown 6 s
+2571	Instrument damage +1 at full HP
+2572	Perfect dodges restore 15 extra energy
+2573	Dodge distance +22%
+2574	Recall purifies anomalies
+2575	Heal 1 HP every 6 kills
+2576	Move speed +14%
+2577	Charge time −25%
+2578	Casting the ultimate clears bullets and resets specialty
+2579	Gain 1 shield after using a tonic
+2580	Probe cooldown −26%
+2581	Gain 8 energy when using a specialty
+2582	Random crit rate +12%
+2583	Gain 1 shield at the start of each fight
+2584	Dodge recovers 30% faster
+2585	Anomaly duration halved
+2586	Gain 9 energy on recall
+2587	Specialty cooldown −20%
+2588	Attack interval −16% with a foe close by
+2589	Three-Line Imbalance
+2590	Polarized Wave
+2591	Offset Scan
+2592	Pipeline Overpressure
+2593	Saturation Point
+2594	Temperature Runaway
+2595	Shield Overload
+2596	Zero Drift
+2597	Split Peak
+2598	Biphasic Current
+2599	Pressure Jump
+2600	High-Frequency Oscillation
+2601	Chamber Pressure Fault
+2602	Diffraction Pattern
+2603	Reagent Splash
+2604	Aperture Overheat
+2605	Crystal Nucleus Growth
+2606	Twin-Clamp Overload
+2607	Three parallel rifts light up in turn
+2608	Two rings spread outward from underfoot
+2609	A fan of cracks opens from narrow to wide
+2610	Five landing points explode in a row along the way
+2611	Four sides seal the outside at once, then the center falls
+2612	Six rays spread from the boss
+2613	Watch the warning underfoot first.
+2614	Then six bullets burst outward from the landing spot.
+2615	The aftershock comes once more from the deflected direction.
+2616	Red Light
+2617	Blue Light
+2618	Purple Light
+2619	Green Light
+2620	Pink Light
+2621	Gold Light
+2622	Shifter
+2623	Floater
+2624	Crystal
+2625	Spiral
+2626	Spore
+2627	Armored
+2628	Charges in and spits a spark
+2629	Fires three fanned particles while circling
+2630	Closes in slowly, quaking out rock chips all around
+2631	Winds about, spitting two droplets
+2632	Near then far, scattering five pollen grains
+2633	Holds at range, releasing spinning light all around
+2634	. HP lost to its bullets adds '
+2635	'. Killing it always gives a tonic.
+2636	Prototype
+2637	Calibrated
+2638	Reinforced
+2639	Loaded
+2640	Extended
+2641	Full Load
+2642	First Sample
+2643	Defeat 1 enemy
+2644	High Throughput
+2645	Defeat 100 enemies in one run
+2646	Pilot Experiment
+2647	Reach a 5 kill streak
+2648	Continuous Observation
+2649	Reach a 12 kill streak
+2650	Tiny Displacement
+2651	Land a perfect dodge
+2652	Break a boss's guard
+2653	Break guard 5 times in one run
+2654	First Recall
+2655	Fully Automatic Recall
+2656	Promise Keeper
+2657	Complete one task
+2658	Happy Collaboration
+2659	Keep 3 promises in one run
+2660	Hold 60 funding at once
+2661	Plenty of Materials
+2662	Hold 10 parts at once
+2663	Fully Equipped
+2664	Have 3 instruments in the backpack
+2665	Ultimate Mod
+2666	Own a tier-5 instrument
+2667	Uncorked
+2668	Use 3 tonics in one run
+2669	Rapid Triggers
+2670	Trigger chips 8 times in one run
+2671	Collector
+2672	Kill 5 mutants in one run
+2673	Self-Repair
+2674	Remove an anomaly with a perfect dodge
+2675	Troubleshooting
+2676	Complete one risk
+2677	Risk Under Control
+2678	Complete 3 risks in one run
+2679	Well Stocked
+2680	Carry 5 kinds of tonics at once
+2681	Core Call
+2682	Clear a room carrying a core
+2683	Sterile Technique
+2684	Finish a fight without damage
+2685	Zero Accidents
+2686	Defeat a boss without damage
+2687	Last Bar
+2688	Clear a room with 1 HP left
+2689	Anomaly Cleared
+2690	Defeat a mutant boss
+2691	First Lab Meeting
+2692	Reach floor 5
+2693	One-Fifth Done
+2694	Reach floor 10
+2695	Halfway There
+2696	Reach floor 25
+2697	Completion in Sight
+2698	Reach floor 50
+2699	Return
+2700	Defeat Sample Zero
+2701	, lasts 10 s
+2702	. Also removes short anomalies.
+2703	Picked up ·
+2704	 · Recalled
+2705	Risk repaid · Parts +3 Funding +15
+2706	Mutant·
+2707	 · Choose a chip
+2708	Hit {n} times for the finisher　　Charge and release for '{c}'　　Press K for '{k}'
+2709	Attack right after a dodge: {f}　　Knock anomalies into walls to stun them
+2710	Hit bullets to knock them back      When energy (top-left bar) is full press Q or right click: ultimate
+2711	Below each portal is what you get inside: with 3 findings from one advisor, their field breaks through
+2712	Press T for the backpack to see this run's findings and gear　　Press G to mod your instrument with parts
+2713	Your companion acts on its own　　At 3, 6 and 9 findings of a group the field deepens
+2714	Tap 'Hit' {n} times for the finisher　　Hold to charge '{c}'　　Tap 'Skill' for '{k}'
+2715	Tap 'Dodge' then 'Hit' at once: {f}　　Wall slams stun anomalies
+2716	Hit bullets to knock them back      When energy is full 'Ult' glows. Tap it: ultimate
+2717	Tap 'Backpack' at the top right for this run's findings and gear　　Tap 'Mod' to upgrade with parts
+2718	|Start
+2719	Muted (press M again to unmute)
+2720	Sound on
+2721	F ·
+2722	 tier
+2723	Energy full!
+2724	Dodge!
+2725	Your advisor shielded you · Tap 'Dodge' to evade
+2726	Your advisor shielded you · Press Space to dodge
+2727	Shield
+2728	Paid off -
+2729	Heavy Hit
+2730	Emergency rescue used up!
+2731	Tangled
+2732	Thread
+2733	Anomaly bullets
+2734	Frz
+2735	Overheated Vesicle's blast
+2736	Berserk!
+2737	Wall Slam
+2738	Kill
+2739	Interrupt
+2740	Shield +1
+2741	Fear
+2742	Another wave of anomalies!
+2743	Streak ×
+2744	|Clear
+2745	Simulation Won ·
+2746	No damage · Funding +3
+2747	Parts +
+2748	Tap Mod
+2749	G Mod
+2750	 s clear
+2751	 · Plugin
+2752	\nParts +2 · Funding +12
+2753	Replaces your '
+2754	Charge '
+2755	New Gear
+2756	 → Lv
+2757	Will replace your '
+2758	Tap 'Item' to use
+2759	Press E or F to use
+2760	 · Cooldown
+2761	Prototype
+2762	Always active once taken. No take-backs
+2763	Always active once taken
+2764	New Finding
+2765	A rare finding from two advisors together
+2766	' complete
+2767	Take it to
+2768	Take this card:
+2769	Next round
+2770	Next joint
+2771	Can choose '
+2772	Gear Drop · Pick One
+2773	's findings · Pick one
+2774	 (
+2775	 more picks)
+2776	You have
+2777	 funding
+2778	Charge ·
+2779	Pick
+2780	 ] Pick
+2781	Click to choose
+2782	Can't choose now
+2783	Swapped out
+2784	Leave
+2785	Leave   Esc
+2786	(choose nothing)
+2787	Reroll
+2788	Reroll   R
+2789	(free this time)
+2790	 funding)
+2791	 · Field
+2792	Procurement · Trade funding for findings
+2793	Treasure Box
+2794	Treasure Box · Trade funding for gear
+2795	Instrument Rack
+2796	Instrument Rack · Trade funding for an instrument
+2797	Full Stop
+2798	Left
+2799	    Kills
+2800	This frame had an error (the game keeps running):
+2801	A small problem occurred and the game resumed automatically\nIf the screen looks wrong, reload and tap 'Continue Last Run'
+2802	Night Lab · Sample Zero
+2803	NIGHT SHIFT  /  SAMPLE ZERO
+2804	Bag T
+2805	Turn your phone sideways for a bigger view
+2806	Item
+2807	Pause
+2808	Night Lab: Sample Zero. Fifty floors of night-shift tasks, a ten-floor speedrun, daily challenges and endless mode.
+2809	Pause game
+2810	Pause game (Esc)
+2811	Open backpack
+2812	Throw or recall

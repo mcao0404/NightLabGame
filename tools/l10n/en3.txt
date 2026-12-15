@@ -1,0 +1,570 @@
+1130	Clear 400 in one run
+1131	Smooth Flow
+1132	Reach a 10 kill streak
+1133	Unstoppable
+1134	Reach a 25 kill streak
+1135	Unstoppable
+1136	Light as a Swallow
+1137	10 perfect dodges in one run
+1138	Untouchable
+1139	40 perfect dodges in one run
+1140	Unscathed
+1141	3 floors without damage in one run
+1142	Indestructible
+1143	10 floors without damage in one run
+1144	Indestructible Layer
+1145	Hanging by a Thread
+1146	Clear with only 1 supply left
+1147	Narrow Escape
+1148	Field Regular
+1149	Recall 20 times in one run
+1150	One Line
+1151	The probe line passes through 5 enemies at once
+1152	Beginner
+1153	Break through in one field (3 findings of a group)
+1154	Advance one field (6 findings of a group)
+1155	Complete one field (9 findings of a group)
+1156	Grand Master
+1157	Wide Learning
+1158	Break through in two fields in one run
+1159	Carry 6 pieces of gear in one run
+1160	Well Funded
+1161	Hold 150 funding at once
+1162	Director Jin's Guest
+1163	Solo
+1164	Reach floor 11 without an advisor
+1165	Lone Walker
+1166	Luo Chuan · Adept
+1167	Reach floor 11 with Luo Chuan
+1168	Ling Ge · Adept
+1169	Reach floor 11 with Ling Ge
+1170	Pan Shan · Adept
+1171	Reach floor 11 with Pan Shan
+1172	Su Xue · Adept
+1173	Reach floor 11 with Su Xue
+1174	All Together
+1175	Clear with all four researchers
+1176	Win Some, Lose Some
+1177	Fall for the first time
+1178	Regular
+1179	Set out 10 times in total
+1180	The Lab Is Home
+1181	Set out 50 times in total
+1182	Lab Zone Regular
+1183	A Thousand Cleared
+1184	Clear 1000 in total
+1185	Clearance
+1186	Clear 5000 in total
+1187	Clearance Expert
+1188	Boss Bane
+1189	Defeat 10 bosses in total
+1190	No Way Back
+1191	Reach floor 60 in Endless
+1192	Boundless
+1193	Reach floor 100 in Endless
+1194	Boundless Researcher
+1195	Number One
+1196	Earn grade 'S' in a run
+1197	S
+1198	Naturalist
+1199	See 20 kinds of anomalies in the codex
+1200	Archivist
+1201	Achievement ·
+1202	　　Funding +
+1203	A
+1204	B
+1205	C
+1206	D
+1207	Institute
+1208	Spend funding to boost abilities and unlock shared instruments
+1209	Back
+1210	Shifts
+1211	Instruments
+1212	Per level:
+1213	Maxed
+1214	‹ Prev
+1215	Next ›
+1216	Charge:
+1217	Details +
+1218	Collapse −
+1219	Lab Default
+1220	Set as Lab Default
+1221	 funding to unlock
+1222	Lab Zone Entrance
+1223	Ten-Floor Speedrun
+1224	Lab Group
+1225	Research Codex
+1226	Companion Station
+1227	Senior · Xiaoman
+1228	Sim Room
+1229	How to Play
+1230	Night Lab
+1231	BIOLOGY   /   NIGHT SHIFT HALL
+1232	Go
+1233	Hit
+1234	Lab Zone Entrance\nContinue · Floor
+1235
+1236	Ten-Floor Speedrun\nContinue · Floor
+1237	\nShifts to go:
+1238
+1239	Funding
+1240	Tap 'Go'
+1241	Press E
+1242	(Locked. Ask Xiaoman)
+1243	Push the stick to walk to a glowing spot
+1244	W A S D to walk to a glowing spot, then press E
+1245	The most common anomaly. It pauses when close, turns red, then lunges. When it turns red, step sideways, or hit it first to interrupt.
+1246	Small, fast and erratic. Very little HP, one hit each. Just don't let a big group surround you.
+1247	Keeps its distance and spits bullets. Basic attacks knock bullets back, and returned bullets hurt anomalies.
+1248	Circles you and dives when ready. It pauses before diving: step away, then hit it after it misses.
+1249	Big and tough. It charges up and rams for two HP. It can't turn while charging, so step sideways; it pants afterwards, so hit it then.
+1250	Leaps high and lands where you just stood. The ring on the floor is the landing spot. It can't touch you in the air: watch the ring and step out.
+1251	Spits threads. They don't hurt but tangle you and slow you a lot. Basic attacks cut incoming threads.
+1252	Harmless. It steals some funding on contact, then runs. Catch and knock it down for double back; if it escapes, it's gone.
+1253	Ignites itself when close and explodes after a while, hurting other anomalies too. Kill it first, or lure it into a crowd.
+1254	Spits poison at your feet. The pool stays for several seconds. Don't stand in green liquid.
+1255	Splits into two small fast daughter cells on death. Leave it for last, or fight it in the open.
+1256	Split from a Binucleate. Very fast, but falls in one hit.
+1257	Stone armor: normally even heavy hits take only 1 HP. Hit it when it pants after a charge, or is stunned or frozen.
+1258	Resonates from the back so nearby anomalies run faster. It doesn't attack, so kill it first.
+1259	Stands far away, aiming at you with a red line. When the line brightens and locks, it fires: step sideways.
+1260	Hops closer, thick-skinned. Not fast: just don't get cornered.
+1261	A translucent anomaly. It suddenly blinks behind you and lunges. When it vanishes, move somewhere else.
+1262	Hides at the back and heals the most wounded anomaly. Kill it first or the others never fall.
+1263	Rooted in place. When you come close, a row of filaments bursts under your feet (a ring lights up first). Go around the ring to hit it, or charge from afar.
+1264	Slowly walks up and slams the floor. The big ring is the area. It rests after the slam: hit it then.
+1265	The tachometer has gone around three times, and it still thinks it's working normally.
+1266	Ram / ring of bullets / summon anomalies. It turns red before ramming: step sideways and hit after it passes.
+1267	At the first exposure, there was only one bright dot on the screen.
+1268	Fan of bullets / spinning barrage / teleport and fire a ring. Basic attacks can knock all bullets back.
+1269	Its last instruction was to clear the corridor.
+1270	Chasing lunge / row of wind blades / chasing whirlwinds. Below half HP it lunges twice; after a miss is your chance.
+1271	Nine pipelines pumping in reverse at once.
+1272	Poison rain / nine fangs / summon snakes. Too close and it tail-whips: hit a few times and back off.
+1273	Its next target is your project funding.
+1274	Pulls you in for a bite (dodge to break free) / ram / ring of spikes. It also eats funding on the floor to heal, so pick it up fast.
+1275	After the heating stage alarm, it flew out of the flames.
+1276	Rapid fire plumes / rain of fire / leaves a fire trail when diving. Floor fire burns for seconds: don't step on it.
+1277	This fridge hasn't been fully defrosted for seven years.
+1278	Swings its arm in circles / a shield chop splits the floor / raises its shield. You can't hurt it behind the shield: wait until it lowers it and charges, dodge, then strike.
+1279	It hides deep in the server room, learning from your combat logs.
+1280	It knows a bit of every other boss's tricks. It 'changes' every third of its HP, with more moves and faster attacks.
+1281	Researchers
+1282	Anomalies
+1283	Risks
+1284	Probes
+1285	Fields
+1286	Ultimates
+1287	Synergies
+1288	Companions
+1289	Looks
+1290	Modules
+1291	Advisors
+1292	Findings
+1293	Stages
+1294	Minions
+1295	Elite Affixes
+1296	Mutants
+1297	Bosses
+1298	Special Moves
+1299	Cores
+1300	Mutations
+1301	Anomalies
+1302	Faults
+1303	Chips
+1304	Tonics
+1305	Plugins
+1306	Tasks
+1307	Shift Logs
+1308	Keepsakes
+1309	Five Zones
+1310	Terrain
+1311	Rooms
+1312	Records
+1313	Cluster Growth
+1314	Fire Line Tracking
+1315	Pulse Oscillation
+1316	Surface Oscillation
+1317	Rotary Scan
+1318	Twin Clamp
+1319	Triple Exposure
+1320	Flash Freeze
+1321	Rotary Cut
+1322	Cell clusters split underfoot. Walk through the gaps in the ring.
+1323	Fire lines follow you. Don't let your retreat get cut off.
+1324	Watch the landing spot after a leap and dodge out of the shadow.
+1325	After avoiding the coil center, dodge the spreading lightning ring.
+1326	Avoid the surface ripples. Watch for heavy hits up close.
+1327	Keep away from the jellyfish and go around its spiral barrage.
+1328	Leave the area where the clamps close.
+1329	Watch for gaps between the three beams.
+1330	Leave the cold air underfoot before the snow falls.
+1331	Stay away from the spin slash, then pass through two offset bullet waves.
+1332	. Growth:
+1333	Enter with this researcher.
+1334	Choose this field, or bring it into the Sim Room.
+1335	First Form
+1336	 finisher '
+1337	Cast the ultimate with the matching field.
+1338	 synergy.
+1339	,
+1340	Use
+1341	follow
+1342	 and trigger the synergy.
+1343	Take it into the Lab Zone once from the Companion Station.
+1344	Equip it or find it in rewards.
+1345	Equip it, charge fully, then release attack.
+1346	Calibrate and fit an indicator. Damage +1.
+1347	Upgrade the shell, fit a stabilizer ring. Attack interval −8%.
+1348	Engrave Thermal, Cryo or Discharge. Damage +1 more; finishers and charges trigger the module.
+1349	Side wings unfold. Attack interval −8% more.
+1350	The halo lights up. Damage +1 more, element power doubled.
+1351	At the mod bench, raise
+1352	 to +
+1353	Engraved when the instrument reaches tier 3.
+1354	Pick the advisor or find this advisor's findings.
+1355	Collect
+1356	's findings up to
+1357	Joint ·
+1358	 and
+1359	After joining both, find it in rewards.
+1360	Find it in findings or the shop.
+1361	Active Gear
+1362	Passive Gear
+1363	Find it in rewards or the shop.
+1364	Met in normal fights, surges, hazard zones or speedrun rooms.
+1365	Met in the Lab Zone.
+1366	Swift
+1367	Guarded
+1368	Self-Destruct
+1369	Toxic
+1370	Meet an elite with this affix.
+1371	Met in the Core Zone or the Sim Room.
+1372	See the boss use this move.
+1373	Wait for the boss to use its alternate move.
+1374	's mutation.
+1375	Turn on mutation in the Sim Room, or fight a guard-break task boss or a late even-floor boss.
+1376	. The backpack holds one core.
+1377	In a run or the Sim Room, defeat
+1378	. Usually lasts 6 s. A perfect dodge or a tonic removes it.
+1379	Take a hit from
+1380	's bullets, or try it in the Sim Room.
+1381	. Endure two fights for 3 parts and 15 funding.
+1382	Accept this risk in the backpack. Pay 8 funding to end it early and forfeit the reward.
+1383	Pick one of three per floor in the backpack. Any in the Sim Room.
+1384	Dose
+1385	Kill a mutant, defeat normal enemies or use it in the Sim Room.
+1386	Enter with this probe.
+1387	General
+1388	Plugin ·
+1389	Pick this plugin when upgrading the probe.
+1390	, must
+1391	Enter a portal marked with this task.
+1392	Complete the matching shift log.
+1393	Visit the Break Room and hear Xiaoman's stories.
+1394	. Common anomalies:
+1395	Reach Zone
+1396	.
+1397	Meet this terrain in the Lab Zone.
+1398	Enter this kind of room.
+1399	 Choose '
+1400	' or '
+1401	Enter a Random Event room and meet this event.
+1402	. Up to
+1403	 tiers.
+1404	Unlock in the Lab Group.
+1405	Earned in real runs only, not the Sim Room.
+1406	Choose researcher and advisor
+1407	Backpack & Mods
+1408	Route Map
+1409	Break Room
+1410	Daily Challenge & Seeds
+1411	First Meeting
+1412	I'm Xiaoman, your senior for tonight's shift. Sample Zero escaped, and every instrument in the building started running its own experiments.
+1413	First Shift
+1414	Pick a researcher at the Lab Zone Entrance. You can't fall on the practice floor.
+1415	Other Skills
+1416	Each shift unlocks new features. Everything opens on the fifth.
+1417	You're Back
+1418	Nice first trip. This time you can bring a probe.
+1419	Partner Advisor
+1420	Collect three findings of one group to unlock the advisor's first stage.
+1421	Press L to throw the probe next to an anomaly, go to the other side and press L again to recall it. It hurts anomalies on its way back. You can also pick a probe when choosing an advisor.
+1422	Tap 'Probe' to throw the probe next to an anomaly, walk to the other side and tap 'Recall'. It hurts anomalies on its way back. You can also pick a probe when choosing an advisor.
+1423	Funding you bring back is saved in 'Lab Group' on the title screen. Trade it for permanent perks that apply from the next run.
+1424	We Meet Again
+1425	I see you can use the probe. Three more things this time.
+1426	The 'Companion Station' in the hall is open. Bring one companion per run. It charges and acts on its own. Feed it leftover supplies after a clear; with enough it evolves, three forms in all. Other companions are recruited with funding.
+1427	Press T to open the backpack and see what you carry. After finding parts, press G to mod your instrument.
+1428	Tap 'Backpack' at the top right to see what you carry. After finding parts, tap 'Mod' to keep upgrading your instrument.
+1429	Anomalies you've met and gear you've found are recorded in the 'Research Codex' on the title screen, with boss moves too.
+1430	Old Hand
+1431	What I give you this time takes some thought.
+1432	Every five floors is a stretch. A route map shows at the start: which line has Procurement, which has a Hazard Zone. Press M to view it again.
+1433	Every five floors is a stretch. A route map shows at the start: which line has Procurement, which has a Hazard Zone. You can view it again when paused.
+1434	A new room appears: the 'Prototype Room'. Take one of three prototypes free. They're strong but each has a cost. Read carefully, or take none.
+1435	Come to the Break Room for coffee and stories about Sample Zero. There's a keepsake every night.
+1436	The Last Few
+1437	That's everything handed over today. The institute's night shift is yours from now on.
+1438	'Ten-Floor Speedrun' on the title screen is a fast ten-floor mode: a boss every two floors, and picking an advisor is an instant breakthrough.
+1439	To practice one move, go to the 'Sim Room'. Nothing is recorded there and falling costs nothing.
+1440	Two new buttons appear below the researcher select. 'Daily Challenge' is one run a day with the same map for everyone. 'Enter Seed' replays the same map.
+1441	It's All Yours
+1442	If you want to hear me again, find 'Xiaoman's Training' in Settings. Stay safe.
+1443	Xiaoman: companions fight on their own\nFeed them leftover supplies after a clear
+1444	Xiaoman: press T to check the backpack\nAfter finding parts, press G to mod
+1445	Xiaoman: tap 'Backpack' at the top right\nAfter finding parts, tap 'Mod'
+1446	<span class=\"npcFace labFace\" role=\"img\" aria-label=\"Xiaoman\"></span>
+1447	W A S D to move, mouse to aim
+1448	Push the bottom-left stick: move
+1449	Left click or J {n} times for {w}'s finisher
+1450	Tap 'Hit' to auto-aim\nTap {n} times for {w}'s finisher
+1451	Space to dodge; attack right after to follow up
+1452	Tap 'Dodge' to evade\nYou take no damage during it and pass through anomalies
+1453	New · Probe: press L to throw, get behind the enemy, press L or dodge to recall
+1454	New · Probe: tap 'Probe' to throw, reposition, then tap 'Recall' or 'Dodge'
+1455	Press K for your specialty. Cooldown shows at the bottom right
+1456	Tap 'Skill' for your specialty
+1457	Hold left click or J, release when full to use '{c}'
+1458	Hold 'Hit', release when full\nto use '{c}'
+1459	Pick a portal: destination above, reward below
+1460	Walk into a portal\nDestination above, reward below
+1461	The anomalies are awake · Careful
+1462	Bottom left
+1463	Bottom right
+1464	Attack / Charge
+1465	Dodge
+1466	Specialty
+1467	Mod
+1468	Space
+1469	Left Shift
+1470	Right Shift
+1471	This key is reserved for movement and menus. Pick another
+1472	NightLab-save-
+1473	Back</button>
+1474	<button class=\"close\" data-go=\"back\" aria-label=\"Close\">
+1475	 × ·
+1476	. Cooldown
+1477	 s.
+1478	Traits
+1479	Dodge Follow-up
+1480	Available Fields
+1481	Night Shift Task
+1482	<div class=\"cover\"><div class=\"identity\"><i></i> BIOLOGY DEPT.　/　NIGHT SHIFT</div><h1>Night<br>Lab<span>.</span></h1><strong>SAMPLE ZERO</strong><p>Two in the morning. The incubator is empty.<br>Every instrument in the building is running its own experiments.</p><button class=\"launch\" data-go=\"next\">Enter the Institute <b>→</b></button><div class=\"minor\"><button class=\"pass\" data-go=\"view\">Boss Move Preview</button><button class=\"pass\" data-go=\"skip\">Skip Training</button></div></div>
+1483	Break Room　·　Senior Xiaoman
+1484	Skip
+1485	Got it
+1486	Continue
+1487	</h2><p>I'll keep this for you for now. After
+1488	 more Lab Zone runs I'll hand it over and explain how to use it.</p></div></div><div class=\"bar\">
+1489	OK
+1490	Movement, attacks, dodge, specialty
+1491	 Lab Zone runs　<small>
+1492	\">Hear Again</button>
+1493	<span class=\"lockNote\">Not yet</span>
+1494	Lab Zone runs so far:
+1495
+1496	<h2>Xiaoman's Training</h2>
+1497	I'm a veteran · Unlock all
+1498	Sound on
+1499	Mute
+1500	Boss Move Preview
+1501	Achievements
+1502	Settings
+1503	Toggle Fullscreen
+1504	With you
+1505	 funding to recruit
+1506	 will enter the Lab Zone with you.
+1507	Recruited
+1508	. Setting out together now.
+1509	Not enough funding. Short by
+1510	.
+1511	Base
+1512	Growth
+1513	Tier 1
+1514	Tier 2
+1515	Tier 3
+1516	　·　Recruited
+1517	<h2>Companion Station</h2><div class=\"petGrid\">
+1518	　·　Bond
+1519	Evolution & Moves
+1520	Acts automatically at three charge bars. Feed leftover supplies after a clear to evolve.
+1521	A bonded researcher gives one bar at the start of each floor.
+1522	One companion per run
+1523	Bring
+1524	Set out
+1525	Recruit
+1526	<i>P</i><span>Break Room<small>
+1527	A keepsake tonight
+1528	Find Xiaoman
+1529	Press I to enter
+1530	Continue Shift
+1531	Start Shift
+1532	Continue Speedrun
+1533	<small class=\"lockNote\">Shifts to go:
+1534	</small>
+1535	<i>P</i><span>Break Room<small>Shifts to go:
+1536	</small></span>
+1537	FIVE LAB ZONES  ·  FIFTY FLOORS
+1538	<b>↑ ↓</b> Select <i></i> <b>Enter</b> Confirm
+1539	<h2>Continue Last Shift</h2><p>
+1540	　·　Difficulty
+1541	Current floor
+1542	Time
+1543	<p>Continue from the start of this floor. Setting out with a new character overwrites this route's progress.</p><div class=\"bar\">
+1544	New Run
+1545	Continue
+1546	Recall Blast
+1547	Slow & Freeze
+1548	Arc Bounce
+1549	\"><div><b>Probe</b>
+1550	Tap 'Probe' to throw, 'Recall' to recall.
+1551	L to throw; L again or dodge to recall.
+1552	Exclusive
+1553	General Plugins
+1554	Plugin Details
+1555	Kept until the end of this run.
+1556	No plugins learned yet
+1557	 · No.
+1558	 plugin
+1559	<h1>Upgrade Probe</h1><p class=\"motto\">Choose a plugin.
+1560	Tap 'Probe' to throw, 'Recall' or dodge to retrieve.
+1561	L to throw; L again or dodge to retrieve.
+1562	‹　Hall
+1563	Chat
+1564	Records
+1565	Keepsakes
+1566	</div></div><header><small>SAMPLE ZERO</small><h1>Break Room</h1></header>
+1567	Bring one keepsake before you go
+1568	 · Carried
+1569	 nights to claim
+1570	Back to Chat
+1571	Retry Same Setup
+1572	Back to Hall
+1573	Records　·　Returns
+1574	, promises kept
+1575	Not recorded
+1576	 · Worn
+1577	View Records
+1578	Shift Senior　·　Xiaoman
+1579	Not worn
+1580	A new story tonight. Read it to get '
+1581	Next night
+1582	Keepsake ·
+1583	Locked ·
+1584	Tap Ult to start, End to finish
+1585	Q or right click to start, press again to finish
+1586	Ultimate in use. Switch synergy after it ends.
+1587	Get one finding from this advisor first.
+1588	Only one synergy at a time. Switching keeps the cooldown and resets the count.
+1589	The sim uses breakthrough tier, starting with full energy.
+1590	Fields are a preview. The chosen advisor appears in the first offer.
+1591	Switch Synergy
+1592	Sim Loadout
+1593	All Advisors
+1594	Locked
+1595	 s each
+1596	, up to 5 per floor
+1597	Ultimate Effect
+1598	, then it finishes automatically.
+1599	Extra energy restored
+1600	Trigger & Growth
+1601	Synergy triggers restore energy, and trigger once more when the ultimate ends.
+1602	Equip Synergy
+1603	Bring to Sim Room
+1604	Pick
+1605	, invite
+1606	<h2>Daily Challenge</h2>
+1607	None
+1608	Today's rule '
+1609	Today's best
+1610	 floors　·　Cleared
+1611	　·　Attempts
+1612	Not attempted yet
+1613	<p>Everyone has the same Lab Zone today. Retry as often as you like. Finish in one go: leaving midway keeps no progress.<br>
+1614	Today's funding has been claimed.
+1615	First time reaching floor 6: funding +15.
+1616	Same seed, same Lab Zone
+1617	<h2>Enter Seed</h2><p>At the end of each run, the seed is shown at the bottom of the summary.<br>Enter it here, then pick a researcher: rooms, anomalies and cards will match that run.</p><p><input id=\"seedBox\" type=\"text\" maxlength=\"16\" autocomplete=\"off\" spellcheck=\"false\" placeholder=\"Empty = random\" value=\"
+1618	\" aria-label=\"Seed\"></p><div class=\"bar\">
+1619	Cancel
+1620	OK
+1621	Clears
+1622	Deepest
+1623	Skills & Growth
+1624	Growth
+1625	Ten fast floors　·　A boss every two floors　·　Advisor pick = breakthrough
+1626	Fifty floors　·　A boss every five floors　·　Defeat Sample Zero
+1627	<h1>Choose Researcher</h1><p class=\"motto\">
+1628	Endless
+1629	On
+1630	Off
+1631	Daily Challenge
+1632	Seed
+1633	Enter Seed
+1634	View All Advisors
+1635	Difficulty
+1636	Lab instrument ·
+1637	Default instrument　⇄
+1638	Tap a character
+1639	Press 1 – 4 or click to choose
+1640	You can't fall on the practice floor
+1641	Choose a field after floor
+1642
+1643	<span><small>Start with
+1644	Findings & Synergies
+1645	Get two more findings of the group and break through at once.
+1646	Collect three findings of one group to break through.
+1647	<h1>Choose Partner Advisor</h1><p class=\"motto\">
+1648	Free Reroll
+1649	Solo · No Findings
+1650	Ultimate ·
+1651	<h2>Choose Research Field</h2><p>
+1652	Energy is filled after choosing.
+1653	The field changes your specialty and ultimate.
+1654	For each boss defeated,
+1655	Synergy Condition
+1656	Click to choose a field
+1657	Press 1 or 2 to choose a field
+1658	Move & Aim
+1659	WASD or arrows to move, mouse to aim. J auto-aim can be toggled in Settings.
+1660	Attacks
+1661	Left click or J repeatedly for the finisher. Hold to charge, then release.
+1662	Space or Shift passes through enemies. Attack right after for a follow-up.
+1663	K uses the character's move. Cooldown shows at the bottom right.
+1664	Ultimate & Gear
+1665	At full energy press Q or right click, press again to finish. E or F uses gear.
+1666	Other
+1667	G mod, number keys pick cards, R reroll, Esc pause, M route map.
+1668	Fifty floors with a boss every five. Clearing unlocks higher difficulty.
+1669	Ten floors, five bosses. Picking an advisor gives three findings. Each route saves separately.
+1670	Finishers, charges and returned bullets give one bar; perfect dodges give two.
+1671	After a breakthrough choose one of two fields. It grows with boss fights.
+1672	Portals
+1673	Reward below, route above. Take a task portal and keep the promise for 2 parts and 12 funding.
+1674	Pick the matching advisor's finding, then a joint of the two. In single-choice rooms, wait for the next joint portal.
+1675	Each run brings funding home for shifts or shared starting instruments.
+1676	. Dodge follow-up can
+1677	The patrol fox chases, the messenger bird restores energy and hits groups, the shield turtle guards and shocks.
+1678	No Damage
+1679	Lose no HP on a combat floor for 3 extra funding on clear.
+1680	Bottom-left stick to move. Auto-aims at nearby foes.
+1681	Tap 'Hit' repeatedly for the finisher. Hold to charge, then release.
+1682	Tap Dodge to evade, then attack at once for a follow-up.
+1683	Tap Skill for the character's special move.
+1684	At full energy tap Ult, then End. Tap Item once you have active gear.
+1685	Pause
+1686	Tap 'Pause' to view moves, 'Mod' to upgrade or swap.
+1687	Simulate any boss with your choice of field and instrument. Run saves are not affected.
+1688	Read the Killing Move
+1689	Red lines mark danger edges. The move lands when the gold line fills. The center of a hollow ring is safe.
+1690	Instrument Mods
+1691	Tap Mod or press G. Three items rotate each floor. Bought instruments can be swapped freely this run.
+1692	Each cleared room gives 1 part, speedrun gives 2, bosses give 3 more.
+1693	At +3 choose Thermal, Cryo or Discharge. Triggers on finishers and charges, stacking with built-in elements.
+1694	Tier 5
+1695	Fully upgraded: +3 damage, attack interval −16%, element power doubled. Auto-saves each floor.
+1696	Throw
+1697	L or tap 'Probe'. Mouse aims at a point; keyboard auto-aim and touch lock on nearby foes.
+1698	Charging
+1699	After throwing the probe, attacks, charges and specialties charge it, up to three bars.
