@@ -14,7 +14,7 @@ const { chromium } = require('playwright');
     game.events.on('step', () => {
       const s = game.scene.getScene('GameScene'); if (!s || !s.sys.isActive() || !s.player || !s.keys) return;
       const p = s.player, k = s.keys, now = s.clock, run = s.run;
-      if (s.hurtPlayer.__w!==1 || B.key !== run.floor+run.roomKind) { B.key = run.floor+run.roomKind; if(s.hurtPlayer.__w!==1){ const h = s.hurtPlayer; s.hurtPlayer = function (d, src) { const b = run.hp; if (run.hp <= d + 1) run.hp = Math.min(run.stats.maxHp, d + 2); h.call(s, d, src); B.hits++; }; s.hurtPlayer.__w=1;} B.hits = 0; B.t0 = performance.now(); B.cl = 0;
+      if (s.hurtPlayer.__w!==1 || B.key !== run.floor+run.roomKind) { B.key = run.floor+run.roomKind; if(s.hurtPlayer.__w!==1){ const h = s.hurtPlayer; s.hurtPlayer = function (d, src) { if (s.clock >= s.invincibleUntil && run.hp <= d + 1) run.hp = Math.min(run.stats.maxHp, d + 2); const b0 = run.hp, b2 = () => b0; const sh=s.shield; h.call(s, d, src); if (s.run.hp < run.hp + 0 && false) {} if (s.run.hp < b2() || s.shield < sh) B.hits++; }; s.hurtPlayer.__w=1;} B.hits = 0; B.t0 = performance.now(); B.cl = 0;
         B.log.push({ f: run.floor, k: run.roomKind, obj: s.children.list.length, tw: s.tweens.getTweens().length, tex: game.textures.getTextureKeys().length, mem: performance.memory ? Math.round(performance.memory.usedJSHeapSize / 1e6) : 0 }); }
       const L = B.log[B.log.length - 1];
       const set = (a) => { k.A.isDown = k.D.isDown = k.W.isDown = k.S.isDown = false; if (a === null) return; const c = Math.cos(a), n = Math.sin(a); if (c > .38) k.D.isDown = true; if (c < -.38) k.A.isDown = true; if (n > .38) k.S.isDown = true; if (n < -.38) k.W.isDown = true; };
