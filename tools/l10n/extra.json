@@ -126,5 +126,9 @@
 " 位　·　查看联合成果": " advisors · view joint findings",
 "当名单中的导师都达到进阶（各 6 份成果），或已无可选成果时，会加入一位新导师。": "When every advisor on the list reaches Advance (6 findings each), or no findings are left to pick, a new advisor joins.",
 "    清除  ": "    Kills  ",
-"清除  ": "Kills  "
+"清除  ": "Kills  ",
+"连续无伤 ×": "Flawless streak ×",
+"无伤": "Flawless",
+" · 经费 +": " · Funds +",
+"连续无伤中断": "Flawless streak broken"
 }
