@@ -57,5 +57,10 @@
 "补给掉率再 −1%": "Supply drop rate −1% more",
 "敌人 ×": "Enemies ×",
 " · 负面效果 ×": " · Penalties ×",
-"本级新增：": "New at this level:"
+"本级新增：": "New at this level:",
+"本局教授：": "This run's professors: ",
+"。全部完成后会有新教授加入。": ". When all are completed, a new professor joins.",
+"全部完成后会有新教授加入。": "When all are completed, a new professor joins.",
+"\n新教授加入本局：": "\nA new professor joins this run: ",
+"新教授加入本局：": "A new professor joins this run: "
 }
