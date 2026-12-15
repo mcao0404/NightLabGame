@@ -58,14 +58,14 @@
         return orig.call(this,v);
       }
       var en = tr(v);
-      if (en===this._text) return this;
+      if (en===this._text && !this.__refit) return this; this.__refit=0;
       try{
-        if (this.__fs0){ st.fontSize = this.__fs0; this.__fs0 = 0; st.update(false); }
+        if (this.__fs0){ st.fontSize = this.__fs0; this.__fs0 = 0; st.update(true); }
         var wrap = st.wordWrapWidth;
         orig.call(this,v); var wz = this.width, hz = this.height;
         orig.call(this,en);
         var k = 1;
-        if (!wrap){ if (this.width > wz*1.12+6) k = (wz*1.12+6)/this.width; }
+        if (!wrap){ var lim = Math.max(wz*1.12+6, this.__roomW||0); if (this.width > lim) k = lim/this.width; }
         else if (this.height > hz*1.35+4) k = Math.sqrt((hz*1.35+4)/this.height);
         if (k<1){
           var px = parseFloat(st.fontSize)||16;
