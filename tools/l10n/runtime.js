@@ -21,6 +21,9 @@
   var cache = new Map();
   function core(s){
     var hit = DICT[s]; if (hit !== undefined) return hit;
+    /* 句末少了句号的整句；一字一空格的大标题 */
+    if (!/[。！？.!?]$/.test(s)){ hit = DICT[s+'。']; if (hit !== undefined) return hit.replace(/\.$/,''); }
+    if (/^[\u3400-\u9fff]( [\u3400-\u9fff])+$/.test(s)){ hit = DICT[s.replace(/ /g,'')]; if (hit !== undefined) return hit; }
     for (var i=0;i<pats.length;i++){ var m = s.match(pats[i][0]); if (m) return pats[i][1].replace(/\$(\d)/g,function(_,n){return tr(m[+n]);}); }
     if (s.indexOf('\n')>=0){ return s.split('\n').map(function(x){return tr(x);}).join('\n'); }
     var out = s.replace(BIG,function(k){return DICT[k];});
