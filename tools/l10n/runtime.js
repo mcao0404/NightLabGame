@@ -27,6 +27,7 @@
     out = out.replace(/([a-z])(\d)/g,'$1 $2').replace(/(\d)([A-Za-z]{2,})/g,'$1 $2');
     for (var j=0;j<RULES.length;j++) out = out.replace(RULES[j][0],RULES[j][1]);
     if (CJK.test(out)) out = out.replace(/[一二三四五六七八九十]/g,function(c){return DICT[c]!==undefined?DICT[c]:c;});
+    out = out.replace(/(^|[^\u3400-\u9fff])([\u3400-\u9fff])(?![\u3400-\u9fff])/g,function(all,pre,c){return DICT[c]!==undefined?pre+DICT[c]:all;});
     out = out.replace(/[「」，。：；！？（）、“”《》]/g,function(c){return PUNCT[c];});
     return out.replace(/ {2,}(?=[,.;:!?')])/g,'').replace(/ +([,.;:!?])/g,'$1').replace(/\( +/g,'(').replace(/ +\)/g,')');
   }
@@ -96,7 +97,7 @@
     var cur = n.nodeValue, rec = zhOf.get(n);
     if (rec && rec.en===cur && lang==='en') return;
     if (!rec || (rec.en!==cur && rec.zh!==cur)) { if (!CJK.test(cur)) { if (rec) zhOf.delete(n); return; } rec = {zh:cur,en:null}; zhOf.set(n,rec); }
-    if (lang==='en'){ rec.en = tr(rec.zh); if (cur!==rec.en) n.nodeValue = rec.en; }
+    if (lang==='en'){ rec.en = (rec.zh.trim()==='爆' && n.parentNode.closest && n.parentNode.closest('#btn-ult')) ? 'Ult' : tr(rec.zh); if (cur!==rec.en) n.nodeValue = rec.en; }
     else if (cur!==rec.zh) n.nodeValue = rec.zh;
   }
   function doAttrs(el){

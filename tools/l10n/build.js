@@ -29,6 +29,11 @@ zh.forEach((z,i)=>{const e=en[i];
   put(z,e);
   if(z.indexOf('\n')>=0){const zl=z.split('\n'),el=e.split('\n');if(zl.length===el.length)zl.forEach((x,k)=>put(x,el[k]));else console.error('line mismatch',i);}
 });
+// 有些长说明在游戏里是一句一句分开显示的：句数对得上的，按句再存一份
+zh.forEach((z,i)=>{const e=en[i];if(/[<>{}\n]/.test(z)||!z.includes('。'))return;
+  const zs=z.split('。').filter(x=>x.trim()),es=e.split(/\.\s+|\.$/).filter(x=>x.trim());
+  if(zs.length<2||zs.length!==es.length)return;
+  zs.forEach((x,k)=>{x=x.trim();if(x.length>=6){put(x+'。',es[k].trim()+'.');put(x,es[k].trim());}});});
 // 后来版本新增的文字：extra.json（中文 → 英文）
 const X=require(W+'extra.json');for(const k in X){D[k]=X[k];}
 // 泛用的「第 」不能译成 Night
