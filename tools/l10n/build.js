@@ -29,6 +29,8 @@ zh.forEach((z,i)=>{const e=en[i];
   put(z,e);
   if(z.indexOf('\n')>=0){const zl=z.split('\n'),el=e.split('\n');if(zl.length===el.length)zl.forEach((x,k)=>put(x,el[k]));else console.error('line mismatch',i);}
 });
+// 后来版本新增的文字：extra.json（中文 → 英文）
+const X=require(W+'extra.json');for(const k in X){D[k]=X[k];}
 // 泛用的「第 」不能译成 Night
 D['第 ']='No. ';D['第']='No.';
 console.error('dict',Object.keys(D).length,'patterns',P.length,'bad',bad);
