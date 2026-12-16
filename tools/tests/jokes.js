@@ -18,8 +18,8 @@ const { chromium } = require('playwright');
   out.over = await p.evaluate(() => { const v = document.querySelector('#sheet .verse'), pn = document.querySelector('#sheet .panel'); return v ? { text: v.textContent, panelBottom: Math.round(pn.getBoundingClientRect().bottom), vh: innerHeight } : null; });
   await p.screenshot({ path: `/tmp/nl/jk-over-${lang}-${w}.png` });
   const cjk = /[一-鿿]/; const probs = [];
-  if (!out.load || !out.tip || !out.pause || !out.over) probs.push('missing');
-  if (lang === 'en') for (const k of ['load', 'tip', 'pause', 'over']) { const t = out[k] && (out[k].text || out[k]); if (t && cjk.test(t)) probs.push('chinese in ' + k); }
+  if (!out.load || out.tip || !out.pause || !out.over) probs.push('missing, or a floor-start note is back (removed in v1.20.0)');
+  if (lang === 'en') for (const k of ['load', 'pause', 'over']) { const t = out[k] && (out[k].text || out[k]); if (t && cjk.test(t)) probs.push('chinese in ' + k); }
   for (const k of ['pause', 'over']) if (out[k] && out[k].panelBottom > out[k].vh) probs.push(k + ' panel overflows');
   if (errs.length) probs.push('errors ' + errs.join('|')); bad += probs.length;
   console.log(lang, w, JSON.stringify(out), probs.length ? 'PROBLEMS ' + probs.join('; ') : 'ok'); await p.close(); }
