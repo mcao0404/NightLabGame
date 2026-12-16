@@ -6,7 +6,7 @@ const [NEW, OLD] = process.argv.slice(2);
   await p.addInitScript((l) => { localStorage.setItem('nightlab-lang', l); localStorage.setItem('nightshift-biolab-meta', JSON.stringify({ guided: true, lampTaught: true, clears: 2, entries: 9, npcTold: 5 })); }, lang);
   await p.goto('file://' + NEW); await p.waitForTimeout(2200);
   await p.evaluate(() => { const r = newRun(false); r.coins = 200; r.floor = 50; r.roomKind = 'boss'; r.kills = 400; r.flawless = 12; game.scene.getScenes(true).forEach(s => game.scene.stop(s.scene.key)); game.scene.start('GameScene', { run: r }); }); await p.waitForTimeout(3000);
-  await p.evaluate(() => game.scene.getScene('GameScene').victory()); await p.waitForTimeout(3500);
+  await p.evaluate(() => game.scene.getScene('GameScene').victory()); await p.waitForTimeout(3500); await p.click('#sheet .paperCert button').catch(() => {}); await p.waitForTimeout(600);
   console.log('victory', lang, w, h, JSON.stringify(await p.evaluate(() => { const s = document.getElementById('sheet'), pn = s.querySelector('.panel'); if (!pn) return { none: true, scenes: game.scene.getScenes(true).map(x => x.scene.key).join(',') }; const r = pn.getBoundingClientRect(), bs = [...pn.querySelectorAll('.bar button')].map(x => Math.round(x.getBoundingClientRect().bottom)); return { cls: pn.className, top: Math.round(r.top), bottom: Math.round(r.bottom), vh: innerHeight, btnBottom: Math.max(...bs), h2: pn.querySelector('h2').innerText }; })), errs);
   if (h === 800 || w === 844) await p.screenshot({ path: `/tmp/nl/win-${lang}-${w}.png` }); await p.close(); }
  // 旧存档
