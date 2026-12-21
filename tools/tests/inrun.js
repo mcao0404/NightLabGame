@@ -34,7 +34,7 @@ const { chromium } = require('playwright');
   await page.waitForTimeout(1500); await snap('portals');
   await S(`s=>{const po=s.portals.getChildren().filter(x=>x.active);s.enterPortal(s.player,po[0])}`); await page.waitForTimeout(1500); await snap('cards');
   console.log('state', await S(`s=>({ch:s.choosing,mode:s.choiceMode,scenes:game.scene.getScenes(true).map(x=>x.scene.key).join(',')})`));
-  for (const k of ['shop', 'event', 'rest', 'forge', 'risk', 'vault', 'upgrade']) { if (!(await page.evaluate((k) => !!CONFIG.ROOM_KINDS[k], k))) { console.log('no kind', k); continue; } await page.evaluate(() => { const s = game.scene.getScene('GameScene'); if (!s.sys.isActive()) { game.scene.getScenes(true).forEach(x => game.scene.stop(x.scene.key)); game.scene.start('GameScene', { run: s.run }); } }); await page.waitForTimeout(800); await room(k, 4); await page.waitForTimeout(1200); await snap('room-' + k); }
+  for (const k of ['shop', 'event', 'rest', 'forge', 'risk', 'treasure', 'spring', 'altar']) { if (!(await page.evaluate((k) => !!CONFIG.ROOM_KINDS[k], k))) { console.log('no kind', k); continue; } await page.evaluate(() => { const s = game.scene.getScene('GameScene'); if (!s.sys.isActive()) { game.scene.getScenes(true).forEach(x => game.scene.stop(x.scene.key)); game.scene.start('GameScene', { run: s.run }); } }); await page.waitForTimeout(800); await room(k, 4); await page.waitForTimeout(1200); await snap('room-' + k); }
   await S(`s=>{s.run.hp=0;s.gameOver()}`); await page.waitForTimeout(2500); await snap('gameover');
   console.log('errors', [...new Set(errors)].slice(0, 8)); await browser.close();
 })();
