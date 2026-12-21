@@ -13,7 +13,7 @@
   var BIG = new RegExp(keys.map(esc).join('|'),'g');
   var pats = PATS.map(function(p){return [new RegExp('^'+p[0]+'$'), p[1]];});
   var RULES = [
-    [/第\s*(\d+)\s*层/g,'Floor $1'],[/第\s*(\d+)\s*夜/g,'Night $1'],[/第\s*(\d+)\s*区/g,'Zone $1'],
+    [/第\s*(\d+)\s*\/\s*([^\s层]+)\s*层/g,'Floor $1 / $2'],[/第\s*(\d+)\s*层/g,'Floor $1'],[/第\s*(\d+)\s*夜/g,'Night $1'],[/第\s*(\d+)\s*区/g,'Zone $1'],
     [/第\s*(\d+)\s*级/g,'Lv $1'],[/(\d+)\s*级/g,'Lv $1'],[/(\d+(?:\.\d+)?)\s*秒/g,'$1 s'],
     [/(\d+)\s*次/g,'$1×'],[/(\d+)\s*层/g,'$1 F'],[/(\d+)\s*[点颗只块件个枚]/g,'$1'],[/(\d+)\s*阶/g,'T$1']
   ];
@@ -28,7 +28,7 @@
     if (s.indexOf('\n')>=0){ return s.split('\n').map(function(x){return tr(x);}).join('\n'); }
     /* v1.30.1：「第 N 层/夜/区/级」如果被词典里泛用的「第 」抢先变成了 No.，就改成先换这几条规则再查词典 */
     var out = s.replace(BIG,function(k){return DICT[k];});
-    if (/No\.\s?\d/.test(out)){ var alt = s; for (var j0=0;j0<4;j0++) alt = alt.replace(RULES[j0][0],RULES[j0][1]); alt = alt.replace(BIG,function(k){return DICT[k];}); if (!CJK.test(alt)) out = alt; }
+    if (/No\.\s?\d/.test(out)){ var alt = s; for (var j0=0;j0<5;j0++) alt = alt.replace(RULES[j0][0],RULES[j0][1]); alt = alt.replace(BIG,function(k){return DICT[k];}); if (!CJK.test(alt)) out = alt; }
     out = out.replace(/([a-z])(\d)/g,'$1 $2').replace(/(\d)([A-Za-z]{2,})/g,'$1 $2');
     for (var j=0;j<RULES.length;j++) out = out.replace(RULES[j][0],RULES[j][1]);
     if (CJK.test(out)) out = out.replace(/[一二三四五六七八九十]/g,function(c){return DICT[c]!==undefined?DICT[c]:c;});
