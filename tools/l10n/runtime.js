@@ -26,7 +26,9 @@
     if (/^[\u3400-\u9fff]( [\u3400-\u9fff])+$/.test(s)){ hit = DICT[s.replace(/ /g,'')]; if (hit !== undefined) return hit; }
     for (var i=0;i<pats.length;i++){ var m = s.match(pats[i][0]); if (m) return pats[i][1].replace(/\$(\d)/g,function(_,n){return tr(m[+n]);}); }
     if (s.indexOf('\n')>=0){ return s.split('\n').map(function(x){return tr(x);}).join('\n'); }
+    /* v1.30.1：「第 N 层/夜/区/级」如果被词典里泛用的「第 」抢先变成了 No.，就改成先换这几条规则再查词典 */
     var out = s.replace(BIG,function(k){return DICT[k];});
+    if (/No\.\s?\d/.test(out)){ var alt = s; for (var j0=0;j0<4;j0++) alt = alt.replace(RULES[j0][0],RULES[j0][1]); alt = alt.replace(BIG,function(k){return DICT[k];}); if (!CJK.test(alt)) out = alt; }
     out = out.replace(/([a-z])(\d)/g,'$1 $2').replace(/(\d)([A-Za-z]{2,})/g,'$1 $2');
     for (var j=0;j<RULES.length;j++) out = out.replace(RULES[j][0],RULES[j][1]);
     if (CJK.test(out)) out = out.replace(/[一二三四五六七八九十]/g,function(c){return DICT[c]!==undefined?DICT[c]:c;});
