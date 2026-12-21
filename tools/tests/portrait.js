@@ -1,0 +1,11 @@
+// 竖屏手机截图：封面、大厅、关卡、暂停。node portrait.js <built.html> <zh|en>
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch({ args: ['--no-sandbox', '--use-gl=swiftshader', '--enable-unsafe-swiftshader'] }); const lang = process.argv[3] || 'zh';
+ const p = await (await b.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })).newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
+ await p.addInitScript((l) => { localStorage.setItem('nightlab-lang', l); localStorage.setItem('nightshift-biolab-meta', JSON.stringify({ guided: true, lampTaught: true, clears: 2, entries: 9, npcTold: 5 })); }, lang);
+ await p.goto('file://' + process.argv[2]); await p.waitForTimeout(3000); await p.screenshot({ path: `/tmp/nl/pt-${lang}-hub.png` });
+ console.log('body', await p.evaluate(() => document.body.className), 'canvas', JSON.stringify(await p.evaluate(() => { const r = document.querySelector('canvas').getBoundingClientRect(); return [Math.round(r.left), Math.round(r.top), Math.round(r.width), Math.round(r.height)]; })));
+ await p.evaluate(() => { const r = newRun(false); r.floor = 6; game.scene.getScenes(true).forEach(s => game.scene.stop(s.scene.key)); game.scene.start('GameScene', { run: r }); document.body.classList.remove('hub'); }); await p.waitForTimeout(2600); await p.screenshot({ path: `/tmp/nl/pt-${lang}-run.png` });
+ console.log(JSON.stringify(await p.evaluate(() => [...document.querySelectorAll('.pad,#satchel,#temper,#landscape,#l10nBtn')].filter(e => e.offsetParent || getComputedStyle(e).position === 'fixed' && getComputedStyle(e).display !== 'none').map(e => { const r = e.getBoundingClientRect(); return [e.id, Math.round(r.left), Math.round(r.top), Math.round(r.right), Math.round(r.bottom)]; }))));
+ await p.evaluate(() => game.scene.getScene('GameScene').pauseGame()); await p.waitForTimeout(900); await p.screenshot({ path: `/tmp/nl/pt-${lang}-pause.png` });
+ console.log('pause panel', JSON.stringify(await p.evaluate(() => { const r = document.querySelector('#sheet .panel').getBoundingClientRect(); return [Math.round(r.left), Math.round(r.top), Math.round(r.right), Math.round(r.bottom), innerWidth, innerHeight]; })), 'errors', errs); await b.close(); })();
